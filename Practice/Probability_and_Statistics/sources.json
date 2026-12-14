@@ -1,0 +1,503 @@
+{
+  "subject": "Probability_and_Statistics",
+  "format": "UTF-8 Markdown and JSON",
+  "no_original_binary_copies": true,
+  "sources": [
+    {
+      "id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_aliases": [
+        "[HIT教材]概率论与数理统计第三版.pdf"
+      ],
+      "page_count": 306,
+      "methods": {
+        "windows_ocr": 306
+      },
+      "output_paths": [
+        "Course/Probability_and_Statistics/Textbook/00_Introduction/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/01_Events_and_Probability/pages_037-039.md",
+        "Course/Probability_and_Statistics/Textbook/01_Events_and_Probability/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/02_Conditional_Probability_and_Independence/pages_058-060.md",
+        "Course/Probability_and_Statistics/Textbook/02_Conditional_Probability_and_Independence/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/03_Random_Variables_and_Distributions/pages_089-091.md",
+        "Course/Probability_and_Statistics/Textbook/03_Random_Variables_and_Distributions/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/04_Multivariate_Distributions/pages_122-125.md",
+        "Course/Probability_and_Statistics/Textbook/04_Multivariate_Distributions/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/05_Moments_and_Limit_Theorems/pages_158-161.md",
+        "Course/Probability_and_Statistics/Textbook/05_Moments_and_Limit_Theorems/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/06_Fundamentals_of_Statistics/pages_182-183.md",
+        "Course/Probability_and_Statistics/Textbook/06_Fundamentals_of_Statistics/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/07_Parameter_Estimation/pages_206-208.md",
+        "Course/Probability_and_Statistics/Textbook/07_Parameter_Estimation/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/08_Hypothesis_Testing/pages_231-232.md",
+        "Course/Probability_and_Statistics/Textbook/08_Hypothesis_Testing/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/09_ANOVA_and_Regression/pages_261-263.md",
+        "Course/Probability_and_Statistics/Textbook/09_ANOVA_and_Regression/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md",
+        "Course/Probability_and_Statistics/Textbook/Front_Matter/pages_001-012.md",
+        "Course/Probability_and_Statistics/Textbook/Appendices/01_MATLAB/pages_273-277.md",
+        "Course/Probability_and_Statistics/Textbook/Appendices/02_Distributions/pages_278-283.md",
+        "Course/Probability_and_Statistics/Textbook/Appendices/03_Glossary/pages_284-288.md",
+        "Course/Probability_and_Statistics/Textbook/Appendices/04_Tables/pages_289-303.md",
+        "Course/Probability_and_Statistics/Textbook/References/pages_304-306.md"
+      ]
+    },
+    {
+      "id": "532a582cf850ee5bedb0325a4ebd40bda714b30eecbb6c35369845becc48ddad",
+      "name": "本部/20-概率论-本部C-答案.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/20-概率论-本部C-答案.pdf"
+      ],
+      "page_count": 4,
+      "methods": {
+        "windows_ocr": 4
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2020_Final_C/Answers/pages_001-004.md"
+      ]
+    },
+    {
+      "id": "d657b179007092df69bc514ff2d6f50963a3da42be23fdf96c3378476105ecae",
+      "name": "本部/19-概率论-本部-答案.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/19-概率论-本部-答案.pdf"
+      ],
+      "page_count": 4,
+      "methods": {
+        "pdf_text": 4
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2019_Final/Answers/pages_001-004.md"
+      ]
+    },
+    {
+      "id": "52e6331fb7fe1d5d2a374bc5473b250a63aa1b12888f8cc78fc3413614ca9d9b",
+      "name": "本部/22-概率论-本部C-试题.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/22-概率论-本部C-试题.pdf"
+      ],
+      "page_count": 3,
+      "methods": {
+        "windows_ocr": 3
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2022_Final_C/Questions/pages_001-003.md"
+      ]
+    },
+    {
+      "id": "70a3430e173730ccf83c37be65bf62ba2e6a7543c8d5fc046e8e1e85f9f7ba16",
+      "name": "本部/11-概率论-本部-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/11-概率论-本部-试题（含答案）.pdf"
+      ],
+      "page_count": 9,
+      "methods": {
+        "windows_ocr": 9
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2011_Final/Questions/pages_001-003.md",
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2011_Final/Answers/pages_004-009.md"
+      ]
+    },
+    {
+      "id": "30a3a7ebf92736549c2c34b7efa88250aac549329419034a58cb3db7a5d1f08e",
+      "name": "本部/17-概率论-本部-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/17-概率论-本部-试题（含答案）.pdf"
+      ],
+      "page_count": 6,
+      "methods": {
+        "pdf_text": 6
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2017_Final/Questions/pages_001-003.md",
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2017_Final/Answers/pages_004-006.md"
+      ]
+    },
+    {
+      "id": "acc87bd42b09bd81f4a4ec927754fed7113e8312b22e2e6efccef37b95545b6b",
+      "name": "本部/19-概率论-本部-试题.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/19-概率论-本部-试题.pdf"
+      ],
+      "page_count": 6,
+      "methods": {
+        "pdf_text": 6
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2019_Final/Questions/pages_001-006.md"
+      ]
+    },
+    {
+      "id": "f11aaf0cd97767f88feb56096ac95e94e715114fd849277082fe5377fa3b13dc",
+      "name": "本部/20-概率论-本部C-试题.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/20-概率论-本部C-试题.pdf"
+      ],
+      "page_count": 3,
+      "methods": {
+        "pdf_text": 3
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2020_Final_C/Questions/pages_001-003.md"
+      ]
+    },
+    {
+      "id": "d90d704250d590e77b171938cd677bec32bcecc06f9dab09a4caa06016022c66",
+      "name": "本部/09-概率论-本部-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/09-概率论-本部-试题（含答案）.pdf"
+      ],
+      "page_count": 8,
+      "methods": {
+        "windows_ocr": 8
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2009_Final/Questions/pages_001-005.md",
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2009_Final/Answers/pages_006-008.md"
+      ]
+    },
+    {
+      "id": "ceb3f142017a9b5ce9ef6243237cbdcae3cfcff38286b0c2f16b8e9bec220819",
+      "name": "本部/14-概率论-本部-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/14-概率论-本部-试题（含答案）.pdf"
+      ],
+      "page_count": 6,
+      "methods": {
+        "windows_ocr": 6
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2014_Final/Questions_and_Solutions/pages_001-006.md"
+      ]
+    },
+    {
+      "id": "3e9e1eaeeb51bbf80c196aaa4d1ed6c6f93011000fde826ad4f8a63c379dc403",
+      "name": "本部/24-概率论-本部C-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/24-概率论-本部C-试题（含答案）.pdf"
+      ],
+      "page_count": 5,
+      "methods": {
+        "pdf_text": 5
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2024_Final_C/Questions_and_Solutions/pages_001-005.md"
+      ]
+    },
+    {
+      "id": "e73f229940173845dae35de3fdee78c9918fed62a17609cddedd3d3cc602fe36",
+      "name": "本部/15-概率论-本部-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/15-概率论-本部-试题（含答案）.pdf"
+      ],
+      "page_count": 7,
+      "methods": {
+        "pdf_text": 7
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2015_Final/Questions/pages_001-003.md",
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2015_Final/Answers/pages_004-007.md"
+      ]
+    },
+    {
+      "id": "1310531fec31d159d11620997cbab0320be17c34de40bd33236595ddb9f93dbd",
+      "name": "本部/18-概率论-本部-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/18-概率论-本部-试题（含答案）.pdf"
+      ],
+      "page_count": 7,
+      "methods": {
+        "pdf_text": 7
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2018_Final/Questions/pages_001-002.md",
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2018_Final/Answers/pages_003-007.md"
+      ]
+    },
+    {
+      "id": "6c5976907caaf3511ec21af9132ff59916c771b2bda25dcc41128b9805b2fbb7",
+      "name": "本部/16-概率论-本部-答案.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/16-概率论-本部-答案.pdf"
+      ],
+      "page_count": 3,
+      "methods": {
+        "pdf_text": 3
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2016_Final/Answers/pages_001-003.md"
+      ]
+    },
+    {
+      "id": "376768308fed26ca2c19a714c2f0b1ce8a1b1593df0cdd8ba43f9c5ac2881c94",
+      "name": "本部/22-概率论-本部X-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/22-概率论-本部X-试题（含答案）.pdf"
+      ],
+      "page_count": 8,
+      "methods": {
+        "windows_ocr": 8
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2022_Final_X/Questions/pages_001-002.md",
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2022_Final_X/Answers/pages_003-008.md"
+      ]
+    },
+    {
+      "id": "e2fc81e07b7dd195b6d1664968d12c2aac356d428d14f4ad5d6779a55efd741f",
+      "name": "本部/25-概率论-本部D-试题.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/25-概率论-本部D-试题.pdf"
+      ],
+      "page_count": 3,
+      "methods": {
+        "windows_ocr": 3
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2025_Final_D/Questions/pages_001-003.md"
+      ]
+    },
+    {
+      "id": "11dba441dddee8fc128cbd3e367018cd1903ce50de6a1652589e3caf416c947f",
+      "name": "本部/10-概率论-本部-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/10-概率论-本部-试题（含答案）.pdf"
+      ],
+      "page_count": 6,
+      "methods": {
+        "windows_ocr": 6
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2010_Final/Questions/pages_001-002.md",
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2010_Final/Answers/pages_003-006.md"
+      ]
+    },
+    {
+      "id": "d432cfbb7bca121a988550ff6f04b31e33d7da1cd873db6f17debece546cf5e5",
+      "name": "本部/13-概率论-本部-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/13-概率论-本部-试题（含答案）.pdf"
+      ],
+      "page_count": 6,
+      "methods": {
+        "windows_ocr": 6
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2013_Final/Questions_and_Solutions/pages_001-006.md"
+      ]
+    },
+    {
+      "id": "a75b851d93d5df01899f0d43dac16d91df7a3e90e4ab232f7b23b1d53e1b792b",
+      "name": "本部/16-概率论-本部-试题.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/本部/16-概率论-本部-试题.pdf"
+      ],
+      "page_count": 3,
+      "methods": {
+        "pdf_text": 3
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2016_Final/Questions/pages_001-003.md"
+      ]
+    },
+    {
+      "id": "227a7c0ef09633af673be2ff38153867eb99f6beac3e58119cd27896f328969e",
+      "name": "深圳/23-概率论-深圳-答案.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/深圳/23-概率论-深圳-答案.pdf"
+      ],
+      "page_count": 11,
+      "methods": {
+        "pdf_text": 11
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2023_Final/Answers/pages_001-011.md"
+      ]
+    },
+    {
+      "id": "dccc8aca5f7577337479556949f6732fb91e7dc27dc70ba164acf26933a1dfb7",
+      "name": "深圳/19-概率论-深圳-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/深圳/19-概率论-深圳-试题（含答案）.pdf"
+      ],
+      "page_count": 11,
+      "methods": {
+        "windows_ocr": 11
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2019_Final/Questions/pages_001-003.md",
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2019_Final/Answers/pages_004-011.md"
+      ]
+    },
+    {
+      "id": "b5dd66da4d28e6b96a6dfd952cf50ec06e7f95c76f846a04e7a0499b23dcd3d4",
+      "name": "深圳/17-概率论-深圳-试题.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/深圳/17-概率论-深圳-试题.pdf"
+      ],
+      "page_count": 4,
+      "methods": {
+        "pdf_text": 4
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2017_Final/Questions/pages_001-004.md"
+      ]
+    },
+    {
+      "id": "482e90626f3ebbabbce87d03fc265b154195a68e3a6a418544702da4d8e6e644",
+      "name": "深圳/24-概率论-深圳-答案.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/深圳/24-概率论-深圳-答案.pdf"
+      ],
+      "page_count": 12,
+      "methods": {
+        "pdf_text": 12
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2024_Final/Answers/pages_001-012.md"
+      ]
+    },
+    {
+      "id": "023f40da73ed09431faf7bb368ea80a4ad3363e81d04ff1c0a767708ac9be567",
+      "name": "深圳/17-概率论-深圳-答案.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/深圳/17-概率论-深圳-答案.pdf"
+      ],
+      "page_count": 3,
+      "methods": {
+        "pdf_text": 3
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2017_Final/Answers/pages_001-003.md"
+      ]
+    },
+    {
+      "id": "b10290454a29b988164f341dc84870fe58a32949d9a1dc7f36670855c75cb49f",
+      "name": "深圳/24-概率论-深圳-试题（回忆版）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/深圳/24-概率论-深圳-试题（回忆版）.pdf"
+      ],
+      "page_count": 8,
+      "methods": {
+        "pdf_text": 8
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2024_Final/Questions_Recall/pages_001-008.md"
+      ]
+    },
+    {
+      "id": "3c1382499ac837742b9f27b708fbdaed2de5e656c859a152c4ef41402a635dad",
+      "name": "深圳/25-概率论-深圳-试题（回忆版）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/深圳/25-概率论-深圳-试题（回忆版）.pdf"
+      ],
+      "page_count": 2,
+      "methods": {
+        "pdf_text": 2
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2025_Final/Questions_Recall/pages_001-002.md"
+      ]
+    },
+    {
+      "id": "2a0ab280e2a910aed3ca6f72172d7a1dfc1a3aebd6e3c2fe560a8373818e72f2",
+      "name": "深圳/21-概率论-深圳-试题.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/深圳/21-概率论-深圳-试题.pdf"
+      ],
+      "page_count": 9,
+      "methods": {
+        "pdf_text": 9
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2021_Final/Questions/pages_001-009.md"
+      ]
+    },
+    {
+      "id": "80bee9385fbf54835dcdb3ddd7549b2f1db3efdfb4cbf85a82b0a255b347cd10",
+      "name": "深圳/21-概率论-深圳-答案.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/深圳/21-概率论-深圳-答案.pdf"
+      ],
+      "page_count": 1,
+      "methods": {
+        "pdf_text": 1
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2021_Final/Answers/pages_001-001.md"
+      ]
+    },
+    {
+      "id": "363a8da95461b2fcd268e995c021300d3655aaf31b3feec8ea9fb6d452c869c7",
+      "name": "深圳/25-概率论-深圳-答案.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/深圳/25-概率论-深圳-答案.pdf"
+      ],
+      "page_count": 1,
+      "methods": {
+        "pdf_text": 1
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2025_Final/Answers/pages_001-001.md"
+      ]
+    },
+    {
+      "id": "2957bd6610a60daa5d623d300db5d1baeb863083ede1ed7352375865791f5e9c",
+      "name": "深圳/23-概率论-深圳-试题（回忆版）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/深圳/23-概率论-深圳-试题（回忆版）.pdf"
+      ],
+      "page_count": 8,
+      "methods": {
+        "pdf_text": 8
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2023_Final/Questions_Recall/pages_001-008.md"
+      ]
+    },
+    {
+      "id": "f020c4c95eed76995c5c1a525438efeb74bd5ba61421a91a4e5d8cb2336fdb22",
+      "name": "威海/20-概率论-威海-试题.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/威海/20-概率论-威海-试题.pdf"
+      ],
+      "page_count": 3,
+      "methods": {
+        "windows_ocr": 3
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Weihai/2020_Final/Questions/pages_001-003.md"
+      ]
+    },
+    {
+      "id": "89d30273d2173b44f919df8167f6f2ea1bb3a8a451d31fdc1ae06b7561204d6d",
+      "name": "威海/10-概率论-威海-试题（含答案）.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/威海/10-概率论-威海-试题（含答案）.pdf"
+      ],
+      "page_count": 10,
+      "methods": {
+        "windows_ocr": 10
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Weihai/2010_Final/Questions/pages_001-004.md",
+        "Practice/Probability_and_Statistics/Exams/Weihai/2010_Final/Answers/pages_005-010.md"
+      ]
+    },
+    {
+      "id": "d703bf22b7d87c3956f65952a7896e1d9c75a731e83aed7ed6162fa666a51af7",
+      "name": "威海/16-概率论-威海-试题.pdf",
+      "source_aliases": [
+        "概率论-期末真题合集-本部威海深圳.zip/威海/16-概率论-威海-试题.pdf"
+      ],
+      "page_count": 2,
+      "methods": {
+        "windows_ocr": 2
+      },
+      "output_paths": [
+        "Practice/Probability_and_Statistics/Exams/Weihai/2016_Final/Questions/pages_001-002.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1339 @@
+{
+  "subject": "Probability_and_Statistics",
+  "encoding": "UTF-8",
+  "page_numbering": "PDF pages, 1-based",
+  "items": [
+    {
+      "path": "Practice/Probability_and_Statistics/Textbook_Exercises/01_Events_and_Probability/pages_037-039.md",
+      "title": "教材习题 · 第 1 章 随机事件与概率",
+      "kind": "exercise",
+      "quality": "ocr_unverified",
+      "source_id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "source_name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_pages": [
+        37,
+        39
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "25 同理可得 ： P （ 上 4 ± ） = 从而 1 1 1 1 ） 一 2 ） ' 1 · ， P04 囝 2 1 “ 艹 1 ） 1 +C +C \" 艹 1 ） (n 一 2 ） 1 1 1 1 3 ！ 4 ！ 当 “ 乛时值趋向于下式的极限 ： 1 1 1 limpn = 1 3 ！ 习题 1 1 （ 1.24 ） 1 在初等微",
+      "keywords": [
+        "样本空间",
+        "事件运算",
+        "古典概率",
+        "几何概率",
+        "统计概率",
+        "公理化定义"
+      ],
+      "role": "Questions",
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md"
+      ],
+      "pairing_level": "collection_not_individual_question"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Textbook_Exercises/02_Conditional_Probability_and_Independence/pages_058-060.md",
+      "title": "教材习题 · 第 2 章 条件概率与独立性",
+      "kind": "exercise",
+      "quality": "ocr_unverified",
+      "source_id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "source_name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_pages": [
+        58,
+        60
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "， 46 第 2 章 条件概率与独立性 习题 2 l. 假设一批产品中一 三等品各占 60 ％ ， 30 ％ ， 10 ％ ， 从中任取一件 ， 发现它不是三等品 ， 求它是 一等品的概率 ． 2 ． 设 10 件产品中有 4 件不合格品 ， 从中任取两件 ， 已知所取两件中有一件是不合格品 ， 求另一件也 是不合格品的概率 ． 3 ． ",
+      "keywords": [
+        "条件概率",
+        "乘法定理",
+        "全概率公式",
+        "贝叶斯公式",
+        "独立性",
+        "二项概率"
+      ],
+      "role": "Questions",
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md"
+      ],
+      "pairing_level": "collection_not_individual_question"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Textbook_Exercises/03_Random_Variables_and_Distributions/pages_089-091.md",
+      "title": "教材习题 · 第 3 章 随机变量及其分布",
+      "kind": "exercise",
+      "quality": "ocr_unverified",
+      "source_id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "source_name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_pages": [
+        89,
+        91
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "习题 3 如在从统计总体中抽取有代表性的样本时 ， 或者在蒙特卡洛方法中 都要使用随机数 ． 真正的随机数是在物理现象中产生的 ， 比如掷硬 币 ， 掷骰子等 ． 在实际应用中通常使用伪随机数 ． 它们是通过固定的 ， 可以重复的计算方法产生的 ． 以下我们讨论服从给定分布函数的随 机数的生成问题 ． 设随机变量 X 的分布函数为 F 0",
+      "keywords": [
+        "离散型分布",
+        "分布函数",
+        "连续型分布",
+        "概率密度",
+        "随机变量函数"
+      ],
+      "role": "Questions",
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md"
+      ],
+      "pairing_level": "collection_not_individual_question"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Textbook_Exercises/04_Multivariate_Distributions/pages_122-125.md",
+      "title": "教材习题 · 第 4 章 多维随机变量及其分布",
+      "kind": "exercise",
+      "quality": "ocr_unverified",
+      "source_id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "source_name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_pages": [
+        122,
+        125
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "110 第 4 章 多维随机变量及其分布 记 4 = { 0 ， 刃 ： 00 0 ， > 0 》 ， 显然有 P( （ x ， ， 4 ） （ 1 ） 对变换 （ 4 ． 60 ） 当 00 ， ） ， 4 时 ， (u “ ） 的值域为 G = 《 (u,v) ： 。 0 “ > 00 此变换满足 定理中的条件 （ 1 ） ， （ 2",
+      "keywords": [
+        "联合分布",
+        "边缘分布",
+        "条件分布",
+        "独立性",
+        "随机变量变换"
+      ],
+      "role": "Questions",
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md"
+      ],
+      "pairing_level": "collection_not_individual_question"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Textbook_Exercises/05_Moments_and_Limit_Theorems/pages_158-161.md",
+      "title": "教材习题 · 第 5 章 随机变量的数字特征与极限定理",
+      "kind": "exercise",
+      "quality": "ocr_unverified",
+      "source_id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "source_name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_pages": [
+        158,
+        161
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "习题 5 l. 假设有 10 只同种电器元件 ， 其中有两只废品 ． 从 这批元件中任取一只 ， 若是废品 ， 则扔掉重新取一 只 ， 若仍是废品 ， 则扔掉再取一只 ． 试求在取到正 品之前 ， 已取出的废品只数的数学期望和方差 ． 2 ． 假设一部机器在 1 天内发生故障的概率为 0 ． 2 ， 机器发生故障时全天停止工作 ， 若 1",
+      "keywords": [
+        "数学期望",
+        "方差",
+        "协方差",
+        "相关系数",
+        "矩",
+        "大数定律",
+        "中心极限定理"
+      ],
+      "role": "Questions",
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md"
+      ],
+      "pairing_level": "collection_not_individual_question"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Textbook_Exercises/06_Fundamentals_of_Statistics/pages_182-183.md",
+      "title": "教材习题 · 第 6 章 数理统计的基本概念",
+      "kind": "exercise",
+      "quality": "ocr_unverified",
+      "source_id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "source_name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_pages": [
+        182,
+        183
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "第 6 章 数理统计的基本概念 （ 2 ） 若 F 、 F （ m ， 的 ， 则 习题 6 l. 某厂生产玻璃板 ， 以每块玻璃上的泡疵点个数为数 量指标 ， 已知它服从均值为 A 的泊松分布 ． 从产品中 抽一个容量为 “ 的样本 ， ， 一 ， 求样本的分布 ． 2 ， 加工某种零件时 ， 每一件需要的时间服从均值为 1 /A 的指",
+      "keywords": [
+        "总体",
+        "样本",
+        "经验分布函数",
+        "卡方分布",
+        "t 分布",
+        "F 分布",
+        "抽样分布"
+      ],
+      "role": "Questions",
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md"
+      ],
+      "pairing_level": "collection_not_individual_question"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Textbook_Exercises/07_Parameter_Estimation/pages_206-208.md",
+      "title": "教材习题 · 第 7 章 参数估计",
+      "kind": "exercise",
+      "quality": "ocr_unverified",
+      "source_id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "source_name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_pages": [
+        206,
+        208
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "习题 7 1. 对某一距离进行 5 次测量 ， 结果 （ 单位 ： m ） 如下 ： 2 781 ， 2 836 ， 2 807 ， 2 763 ， 2 858 ． 己知测量结果服 从 ） ， 求参数和伊 2 的矩估计值 ， · · ,Xn 是来自对数级数分布 2 ． 设 ． 丫 1 ,X2 ， 1 （ 0 < p < 1 ， 左 = 1",
+      "keywords": [
+        "矩估计",
+        "极大似然估计",
+        "估计量评价",
+        "区间估计"
+      ],
+      "role": "Questions",
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md"
+      ],
+      "pairing_level": "collection_not_individual_question"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Textbook_Exercises/08_Hypothesis_Testing/pages_231-232.md",
+      "title": "教材习题 · 第 8 章 假设检验",
+      "kind": "exercise",
+      "quality": "ocr_unverified",
+      "source_id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "source_name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_pages": [
+        231,
+        232
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "219 2 2 习题 8 0 血 0 血 两者的分子相同 ， 差别在于分母的标准差上 ， ' * 的标准差 2 2 一 + 中既含有不同种子 A ， 召引起的差异 ， 又含有 10 块土地间 的差异 ； 的标准差一 一仅含有不同种子 ， 4 ， 召引起的差异 ， 而 10 块土地间的差异在其中已不复存在了 ， 或者说土地差异的干扰已排 除",
+      "keywords": [
+        "两类错误",
+        "正态总体检验",
+        "t 检验",
+        "F 检验",
+        "非参数检验"
+      ],
+      "role": "Questions",
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md"
+      ],
+      "pairing_level": "collection_not_individual_question"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Textbook_Exercises/09_ANOVA_and_Regression/pages_261-263.md",
+      "title": "教材习题 · 第 9 章 单因素试验的方差分析及一元正态回归分析",
+      "kind": "exercise",
+      "quality": "ocr_unverified",
+      "source_id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "source_name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_pages": [
+        261,
+        263
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "定义 9 ． 3 ． 1 设的 ： a + +e ， 0 · ， 相互独立 ， 的 =a+bx ， 记 = “ ， 称 e, 为的的残差 ， 〗 e = 〗 @一的 2 ： 0 称为残差平方和 ． 残差可以看作是随机误差 0 的估计 ， 具有如下三条性质 ： （ 1 ） 残差满足约束条件 （ 2 ） E(eD = 0 ； 2 1 1 2 ",
+      "keywords": [
+        "单因素方差分析",
+        "一元线性回归",
+        "显著性检验",
+        "预测"
+      ],
+      "role": "Questions",
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md"
+      ],
+      "pairing_level": "collection_not_individual_question"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md",
+      "title": "教材部分习题参考答案",
+      "kind": "exercise",
+      "quality": "ocr_unverified",
+      "source_id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "source_name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_pages": [
+        264,
+        272
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "部分习题参考答案 37 132 4 ， （ 1 ） （ 2 ） 12 （ 3 ） ， 4 = 0 ， 3 0 ， 169 ， 43 66 ， 169 ' ] 69 ， 2 33 ． （ 1 ， 3 ， 4 ） ， 6 ． 0 ） ] / 1 2 ； （ 2 ） 1 / 20 ． （ 2 ） 41 / 96 ． 7 ． （ 1 ） A ； ",
+      "keywords": [],
+      "role": "Answers"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2009_Final/Questions/pages_001-005.md",
+      "title": "2009 年本部概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "d90d704250d590e77b171938cd677bec32bcecc06f9dab09a4caa06016022c66",
+      "source_name": "本部/09-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        5
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "注意行为规范 遵守考场纪律 专业班级 考生姓名 任课教师 订 内 不 得 主管领导 审核签字 哈工大 2 佣 9 季学期 概率论与数理统计试题 〈 注 ： 需用到的标准正态分布表 ， t 一分布表见第四页末尾处 题号 分数 四五六七 八九十 1 总分 、 填空题 （ 每题 3 分 ， 共计巧分 ） 1 ． 若事件六 B 满足 P （ B ",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2009,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2009_Final/Answers/pages_006-008.md"
+      ],
+      "pairing_level": "exam_collection",
+      "partial_ocr_pages": [
+        4
+      ]
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2009_Final/Answers/pages_006-008.md",
+      "title": "2009 年本部概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "d90d704250d590e77b171938cd677bec32bcecc06f9dab09a4caa06016022c66",
+      "source_name": "本部/09-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        6,
+        8
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "哈工大资源分享站 QQ2842305604 2009 概率统计考试题答案 填空题 9 、 选择题 2 ℃ ； 4 4 3 4.B• 5.D 、 解 ： 设 B = “ 取出的一个球是白球 ” ， 再设 4 = “ 取到了第 i 箱 ” ， 则由全概率公式有 3 1 1 3 5 53 3 5 6 8 120 攴 > 00 > 0 e- ， ",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2009,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2009_Final/Questions/pages_001-005.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2010_Final/Questions/pages_001-002.md",
+      "title": "2010 年本部概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "11dba441dddee8fc128cbd3e367018cd1903ce50de6a1652589e3caf416c947f",
+      "source_name": "本部/10-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        2
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "哈工大资源分享站 QQ2842 56 哈工大 2010 年秋季学期 概率论与数理统计试题 填空题 （ 每小题 3 分 ， 共 5 小题 ， 满分 15 分 ） 1. 设事件 、 B 仅发生一个的概率为 0 ． 3 ， 且玖蓋 ） + P(B) = 0 ． 5 ， 则 、 召至少 有一个不发生的概率为 2e 2 ' ， > 0 ， 则丫 =",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2010,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2010_Final/Answers/pages_003-006.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2010_Final/Answers/pages_003-006.md",
+      "title": "2010 年本部概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "11dba441dddee8fc128cbd3e367018cd1903ce50de6a1652589e3caf416c947f",
+      "source_name": "本部/10-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        3,
+        6
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "哈工大资源分享站 QQ2842305604 2010 年概率期末答案 、 填空题 · 1 · 0 · 9 2 · 歹 ， 0 ） ： 4 × t 0 ． 05 / 2 = （ 26 ． 8 ， 33 ． 2 ） ； 5 · 1 + 3e 一 2 一 4e 一三 1 ， 0 < y < 1 0 ， 其他 64 0 ． 05 / 2 、 选择",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2010,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2010_Final/Questions/pages_001-002.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2011_Final/Questions/pages_001-003.md",
+      "title": "2011 年本部概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "70a3430e173730ccf83c37be65bf62ba2e6a7543c8d5fc046e8e1e85f9f7ba16",
+      "source_name": "本部/11-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "3 · 设随机变量 Xt ， ” 相互独立 ， 服从区间 （ 0 ， 6 ） 上的均匀分布 · A ' ， 服从正态分 布 （ 0 ， 4), 服从参数为 3 的泊松分布 ， 则 7 ： 一 2 + 3 的方差为 4 ． 若用机器装罐头 ， 己知罐头重量一 ， 0 · 022 ） ， 则机抽取 25 个进行測量 ， 得样本 均 = l.0",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2011,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2011_Final/Answers/pages_004-009.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2011_Final/Answers/pages_004-009.md",
+      "title": "2011 年本部概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "70a3430e173730ccf83c37be65bf62ba2e6a7543c8d5fc046e8e1e85f9f7ba16",
+      "source_name": "本部/11-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        4,
+        9
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "2 011 年概率期末答案 填空题 ： （ 巧分 ） 一 1 2 3 、 选择题 ： （ 15 分 ） IC 1 4 1 8 0 ， 一 1 < 丿 < 1 一 5 < 丿 < 其它 3 · DY = 46 4 · （ L042 ， 1 058 ） · 5 · 咭工虹墙 扌 1 ， 艿 “ 此人买下 ． ” 再设 4 = “ 取到了有 i",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2011,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2011_Final/Questions/pages_001-003.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2013_Final/Questions_and_Solutions/pages_001-006.md",
+      "title": "2013 年本部概率论期末 · 试题与答案",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "d432cfbb7bca121a988550ff6f04b31e33d7da1cd873db6f17debece546cf5e5",
+      "source_name": "本部/13-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        6
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "哈工大资源分享站 QQ2842 56 2013 年哈工大概率统计试题及答案 填空题 （ 每小题 3 分 ， 共 5 小题 ， 满分 15 分 ） I. 设随机事件六 B ， C 相互独立 ， 且 P(A) = 0 ， 5 ， P(B) = 0 ， 25 ， P(C) = 0 ， 2 ， 则随机事件六 B ， C 至少有一个不发生的概率为 ",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2013,
+      "variant": null,
+      "role": "Questions_and_Solutions",
+      "recall": false,
+      "paired_paths": [],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2014_Final/Questions_and_Solutions/pages_001-006.md",
+      "title": "2014 年本部概率论期末 · 试题与答案",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "ceb3f142017a9b5ce9ef6243237cbdcae3cfcff38286b0c2f16b8e9bec220819",
+      "source_name": "本部/14-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        6
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "3 · 设随变量灭服从参数为旯的泊松分布 ， 且 EX2 = 20 ， 则尸 （ 2 ） = 令 = + 丫 ， 则 EZV2 ： 《 概率论与数理统计 》 试题 2014 年 、 填空题 （ 每小题 3 分 ， 共 5 小题 ， 满分巧分 ） 1. 设事件与召相互独立 ， 事件 B 与 C 互不相容 ， 事件与 C 不能同时发生 ， 且",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2014,
+      "variant": null,
+      "role": "Questions_and_Solutions",
+      "recall": false,
+      "paired_paths": [],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2015_Final/Questions/pages_001-003.md",
+      "title": "2015 年本部概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "e73f229940173845dae35de3fdee78c9918fed62a17609cddedd3d3cc602fe36",
+      "source_name": "本部/15-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "2015 年哈工大概率统计试题 一、填空题（每小题3 分，共5 小题，满分15 分） 1．设 P A  P B  0.7 ，且 A, B 只发生一个的概率为0.5，则 A, B 都发生的概率为 ________________ ． e - x，x  0 X 2．设随机变量X 的概率密度为 f X ( x )   ，则随",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2015,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2015_Final/Answers/pages_004-007.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2015_Final/Answers/pages_004-007.md",
+      "title": "2015 年本部概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "e73f229940173845dae35de3fdee78c9918fed62a17609cddedd3d3cc602fe36",
+      "source_name": "本部/15-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        4,
+        7
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "2015 年哈工大概率统计试题及答案 一、填空题：（15 分）  0, y  1 1.0.1 2. f Y ( y )  1 3.6 4.(4.786, 6.214) . 5．1 2 , y  1 9  y 二、选择题：（15 分） 1C 2B 3A 4D 5B 三、解：（1）设 A1 , A2 , A3 , A4 分别表",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2015,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2015_Final/Questions/pages_001-003.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2016_Final/Answers/pages_001-003.md",
+      "title": "2016 年本部概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "6c5976907caaf3511ec21af9132ff59916c771b2bda25dcc41128b9805b2fbb7",
+      "source_name": "本部/16-概率论-本部-答案.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "7  21y , e 1  y  e 3. 0.5 4.（19.5617，20.4383）5. 5 Y ( y )  一．1.15 2. f  ,0 其他 （3 分/题，总共15 分） 二．1.D 2.B 3.A 4. C 5.B （3 分/题，总共15 分） 三．解：设 A=“先取出的为一等品”， B=“后取出的为一等品”",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2016,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2016_Final/Questions/pages_001-003.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2016_Final/Questions/pages_001-003.md",
+      "title": "2016 年本部概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "a75b851d93d5df01899f0d43dac16d91df7a3e90e4ab232f7b23b1d53e1b792b",
+      "source_name": "本部/16-概率论-本部-试题.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "一、填空题（每小题3 分，共5 小题，满分15 分） 1 2 1 1．设事件A ，B 满足 P ( B | A)  ， P ( B | A )  ， P ( A)  ，则 P (B )  5 5 3 ____________． 2．设随机变量 X ~ U  1,1 ，则 Y  e X 的概率密度 fY y _____",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2016,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2016_Final/Answers/pages_001-003.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2017_Final/Questions/pages_001-003.md",
+      "title": "2017 年本部概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "30a3a7ebf92736549c2c34b7efa88250aac549329419034a58cb3db7a5d1f08e",
+      "source_name": "本部/17-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "一、填空题（每小题3 分，共5 小题，满分15 分） 1. 若事件A、B 满足 P ( AB )  P ( A B ) ，且 P ( A)  p ，则 P ( B )  . 2. 随机向量( X , Y ) 的分布列为 X -1 0 1 Y -1 a 0 0.2 0 0.1 b 0.1 1 0 0.2 c 2 且 P ( XY  ",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2017,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2017_Final/Answers/pages_004-006.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2017_Final/Answers/pages_004-006.md",
+      "title": "2017 年本部概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "30a3a7ebf92736549c2c34b7efa88250aac549329419034a58cb3db7a5d1f08e",
+      "source_name": "本部/17-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        4,
+        6
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "答案： 一、填空题（每小题3 分，共5 小题，满分15 分） 11．1-p ； 2. (0.1, 0.2, 0.1)； 3. ； 4. (-3, 30.8) ； 5. （75.05 ，84.95 ） 6 二、填空题（每小题3 分，共5 小题，满分15 分） 1. C； 2. B ； 3. C ； 4. D ； 5. B 三、（8 分）解：",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2017,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2017_Final/Questions/pages_001-003.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2018_Final/Questions/pages_001-002.md",
+      "title": "2018 年本部概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "1310531fec31d159d11620997cbab0320be17c34de40bd33236595ddb9f93dbd",
+      "source_name": "本部/18-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        2
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "2018 年秋季学期概率论与数理统计期末考试试题及答案 一、填空题（每小题3 分，共5 小题，满分15 分） 1．设事件A 与B 互斥，且 P ( A)  0.2, P ( B )  0.5 ，则 P ( A B ) ______. 2. 设随机变量 X 1 , X 2 , X 3 相互独立，且 X 1 ~U (0,6), X 2 ",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2018,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2018_Final/Answers/pages_003-007.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2018_Final/Answers/pages_003-007.md",
+      "title": "2018 年本部概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "1310531fec31d159d11620997cbab0320be17c34de40bd33236595ddb9f93dbd",
+      "source_name": "本部/18-概率论-本部-试题（含答案）.pdf",
+      "source_pages": [
+        3,
+        7
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "2018-2019 秋季学期概率统计期末考试参考答案 一．填空题（3 分/题，共15 分） 2 21. 0.3 2.37 3. 6.5 4. 5.(4.412, 5.588) ( (4.0, 6.0)都算对) 3 二．选择题（3 分/题，共15 分） 1. A 2.D 3.B 4.C 5.C 3",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2018,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2018_Final/Questions/pages_001-002.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2019_Final/Answers/pages_001-004.md",
+      "title": "2019 年本部概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "d657b179007092df69bc514ff2d6f50963a3da42be23fdf96c3378476105ecae",
+      "source_name": "本部/19-概率论-本部-答案.pdf",
+      "source_pages": [
+        1,
+        4
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "2019 秋季学期概率统计期末考试参考答案 一．填空题（3 分/题，共15 分） 1. 0.8 2. 5 3. 0.5 . 4. 11 12 5. (2.68, 2.72) 二．选择题（3 分/题，共15 分） 1. C 2.A 3.A 4.D 5.B 三．（8 分）解：（1）设A 表示枪已校正，B 表示射击中靶，则 𝐵⊂𝐴+ 𝐴̅ 利用",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2019,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2019_Final/Questions/pages_001-006.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2019_Final/Questions/pages_001-006.md",
+      "title": "2019 年本部概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "acc87bd42b09bd81f4a4ec927754fed7113e8312b22e2e6efccef37b95545b6b",
+      "source_name": "本部/19-概率论-本部-试题.pdf",
+      "source_pages": [
+        1,
+        6
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "主管 哈尔滨工业大学2019-2020 学年 秋 季学期 … 领导 … 审核 … … 概率论与数理统计期末考试 试 题 签字 … … … 题号 一 二 三 四 五 六 七 总分 … … … 得分 … … … 阅卷人 … … … … … （本试卷共有七道大题满分70 分，其中填空题15 分，选择题15 分，其余大题40 分） …… … … ",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2019,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2019_Final/Answers/pages_001-004.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2020_Final_C/Answers/pages_001-004.md",
+      "title": "2020 年本部概率论期末 C 卷 · 答案",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "532a582cf850ee5bedb0325a4ebd40bda714b30eecbb6c35369845becc48ddad",
+      "source_name": "本部/20-概率论-本部C-答案.pdf",
+      "source_pages": [
+        1,
+        4
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "2020 年秋季概率统计考试答案 （ 2021 丰 3 ） I.D ， 5 12 2 ． A ， 2 ． 3 ， B ， 4 ， C ， 2e ， 丌 （ 1 + e2 ， ） 5 ． D ， 4 ． F （ 1 ， 3 ） 12 5 ． （ 17 ． 02 ， 18 ． 98 ） ， · 解 ： 设 B = 从乙袋中取到白球 ） ， ：",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2020,
+      "variant": "C",
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2020_Final_C/Questions/pages_001-003.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2020_Final_C/Questions/pages_001-003.md",
+      "title": "2020 年本部概率论期末 C 卷 · 试题",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "f11aaf0cd97767f88feb56096ac95e94e715114fd849277082fe5377fa3b13dc",
+      "source_name": "本部/20-概率论-本部C-试题.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "主管 哈尔滨工业大学2020 学年秋季学期 领导 … 审核 … 签字 … 《概率论与数理统计C》试 题 … … … … 题号 一 二 三 四 五 六 七 总分 … … … 得分 … … … 阅卷人 … … … 片纸鉴心诚信不败 …… … … … … … … 一、单项选择题（每小题3 分，共5 小题，满分15 分） … 草 纸 … … … ",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2020,
+      "variant": "C",
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2020_Final_C/Answers/pages_001-004.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2022_Final_C/Questions/pages_001-003.md",
+      "title": "2022 年本部概率论期末 C 卷 · 试题",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "52e6331fb7fe1d5d2a374bc5473b250a63aa1b12888f8cc78fc3413614ca9d9b",
+      "source_name": "本部/22-概率论-本部C-试题.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "哈尔滨工业大学 2022 学年秋季学期 领导 审核 《 概率论与数理统计 c 》 考试试题 ： 0 的的 0 《 （ 本试卷共有七道大题满分 70 分 ， 其中填空题 15 分 ， 选择题 15 分 ， 其余大题 40 分 ） 、 填空题 （ 每小题 3 分 ， 共 5 小題 ， 满分 15 分 ） 封 2 ， 3 ． 4 ． 5 ． 设",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2022,
+      "variant": "C",
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2022_Final_X/Questions/pages_001-002.md",
+      "title": "2022 年本部概率论期末 X 卷 · 试题",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "376768308fed26ca2c19a714c2f0b1ce8a1b1593df0cdd8ba43f9c5ac2881c94",
+      "source_name": "本部/22-概率论-本部X-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        2
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "2 ， 设二维随机变量 （ ． ， 1 ） 的分布函数为丆回 ， 己知 X=Y. 且都服从标雒正态分布 ， 2 (A) 口 = 0 ， b = 0 ； (C) 0 = 0 ， b < 0 ； (D) n 0 ， b ） = 0 ； 3 ． 总体 -X ' 、 N(g ， ） ， 抽取简单随机样本叾 ， 一 ， ． r, 的统计量 Y = ",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2022,
+      "variant": "X",
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2022_Final_X/Answers/pages_003-008.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2022_Final_X/Answers/pages_003-008.md",
+      "title": "2022 年本部概率论期末 X 卷 · 答案",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "376768308fed26ca2c19a714c2f0b1ce8a1b1593df0cdd8ba43f9c5ac2881c94",
+      "source_name": "本部/22-概率论-本部X-试题（含答案）.pdf",
+      "source_pages": [
+        3,
+        8
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "（ 2 ） 判别 ， · ． ） 是否是一的无饞估计 ， 若是有偏估计修正为无偏估计 ： （ 3 ） 判别丆 （ ， 。 ． r„ ） 是否是一的相合估计 · 七 、 （ 满分 6 分 ） 设叾 ， ． ， 一 ， ． 是相互独立的 ” 个随机变量 ， 求 （ 1) z 的概率密度函数仁 ） ； （ 2 ） 若某段道路原来有 5 个路灯 ",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2022,
+      "variant": "X",
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Main_Campus/2022_Final_X/Questions/pages_001-002.md"
+      ],
+      "pairing_level": "exam_collection",
+      "blank_pages": [
+        8
+      ]
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2024_Final_C/Questions_and_Solutions/pages_001-005.md",
+      "title": "2024 年本部概率论期末 C 卷 · 试题与答案",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "3e9e1eaeeb51bbf80c196aaa4d1ed6c6f93011000fde826ad4f8a63c379dc403",
+      "source_name": "本部/24-概率论-本部C-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        5
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "2024 年秋季学期概率论与数理统计C 试题与答案 一、单项选择题（每小题3 分，共5 小题，满分15 分）  ax b , 0  x  1 3 其他 41.设随机变量X 的概率密度函数为 f ( x )  0, ，且 E ( X )  ，则( ) （A） a  3, b  2 . （B） a  2, b  3 ",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2024,
+      "variant": "C",
+      "role": "Questions_and_Solutions",
+      "recall": false,
+      "paired_paths": [],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Main_Campus/2025_Final_D/Questions/pages_001-003.md",
+      "title": "2025 年本部概率论期末 D 卷 · 试题",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "e2fc81e07b7dd195b6d1664968d12c2aac356d428d14f4ad5d6779a55efd741f",
+      "source_name": "本部/25-概率论-本部D-试题.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "哈尔滨工业大学 2025 学年秋季学期 《 概率论与数理统计 D 》 试题 四 阅鞋人 五 六 七 总分 片纸鉴心诚信不败 、 犟项选择 （ 每小 2 允共 5 小 ， 满分 10 分 ） 1. 随机事件刀满足烈 U 切 + BIAU 切 = 1, 则下列正确的是 （ ） (A) 与不相容 ． (B) 与独立 ． (C) AB 与种立 (",
+      "keywords": [],
+      "campus": "本部",
+      "year": 2025,
+      "variant": "D",
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Weihai/2010_Final/Questions/pages_001-004.md",
+      "title": "2010 年威海概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "89d30273d2173b44f919df8167f6f2ea1bb3a8a451d31fdc1ae06b7561204d6d",
+      "source_name": "威海/10-概率论-威海-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        4
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "哈工大 （ 威海 ） 2009 / 2010 学年春季学期 概率论与数理统计试题 (A) 四五六七八总分 题号 分数 、 填空题 （ 每小题 3 分 ， 共巧分 ） （ 1 ） （ 2 ） （ 3 ） （ 4 ） 〈 5 ） 设 ： 0 · 5 ， ： 0 · 6 ， 丨 = 0 & 则召至少发生一个的概率 为 设光服从泊松分布 ， 若 ",
+      "keywords": [],
+      "campus": "威海",
+      "year": 2010,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Weihai/2010_Final/Answers/pages_005-010.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Weihai/2010_Final/Answers/pages_005-010.md",
+      "title": "2010 年威海概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "89d30273d2173b44f919df8167f6f2ea1bb3a8a451d31fdc1ae06b7561204d6d",
+      "source_name": "威海/10-概率论-威海-试题（含答案）.pdf",
+      "source_pages": [
+        5,
+        10
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "解 ： （ l) 0 · 8 = 召@） ： 得玖司 = 1 一冈 ） 尸 （ U 司 ： 尸 （ + P （ 一 B ） ： 1 · 1 一 0 · 2 ： 0 · 9 · （ 2 ） 光 、 P （ 旯 〗 6 ： E 光 2 ： D + （ E 光 ） 2 ： 旯 + 尸故旯 = 2 · p （ 光 > l) ： 1 一 P （ 孓",
+      "keywords": [],
+      "campus": "威海",
+      "year": 2010,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Weihai/2010_Final/Questions/pages_001-004.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Weihai/2016_Final/Questions/pages_001-002.md",
+      "title": "2016 年威海概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "d703bf22b7d87c3956f65952a7896e1d9c75a731e83aed7ed6162fa666a51af7",
+      "source_name": "威海/16-概率论-威海-试题.pdf",
+      "source_pages": [
+        1,
+        2
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "OO OO 如 哈工大 （ 威海 ） 2015 / 2016 学年春季学期 概率论与数理统计试题 (A) 四五六七八九十总分附加 题号 分数 、 填空 1 、 A 、 B 是随机事件 ， P ： 0 · 4 ， P 但 ） ： 03 ， P(A+B)=0.5 ， 求 P(A 司 ： 2 、 甲袋中有 ] 个白球 ， 3 个黑球 ， 乙袋中",
+      "keywords": [],
+      "campus": "威海",
+      "year": 2016,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Weihai/2020_Final/Questions/pages_001-003.md",
+      "title": "2020 年威海概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "f020c4c95eed76995c5c1a525438efeb74bd5ba61421a91a4e5d8cb2336fdb22",
+      "source_name": "威海/20-概率论-威海-试题.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "哈尔滨工业大学 （ 威海 ） 2019 / 2020 学年春季学期 考试形式 ： 一 、 填空题 概率论与数理统计试题卷 (A) 闭卷答题时间 ： 120 （ 分钟 ） 本卷面成绩占课程成绩 ％ （ 每题 2 分 ， 共 16 分 ） · 1. 有三个箱子 ， 第一个箱子中有 4 个黑球 ， 1 个白球 ； 第二个箱子中有 3 个黑球 ，",
+      "keywords": [],
+      "campus": "威海",
+      "year": 2020,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2017_Final/Questions/pages_001-004.md",
+      "title": "2017 年深圳概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "b5dd66da4d28e6b96a6dfd952cf50ec06e7f95c76f846a04e7a0499b23dcd3d4",
+      "source_name": "深圳/17-概率论-深圳-试题.pdf",
+      "source_pages": [
+        1,
+        4
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "主管 哈尔滨工业大学（深圳）2017 学年 秋 季学期 领导 审核 概率论与数理统计试题 签字 题号 一 二 三 四 五 六 七 八 九 十 总分 得分 阅卷人 注意行为规范 遵守考场纪律 … … 一、填空题（每小题3 分，共5 小题，满分15 分） … … 1. 若事件 A, B 满足 P ( B | A)  P ( B | A) ，",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2017,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2017_Final/Answers/pages_001-003.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2017_Final/Answers/pages_001-003.md",
+      "title": "2017 年深圳概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "023f40da73ed09431faf7bb368ea80a4ad3363e81d04ff1c0a767708ac9be567",
+      "source_name": "深圳/17-概率论-深圳-答案.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "哈尔滨工业大学（深圳）2017 秋《概率论与数理统计》答案 一、1. 1/2 2. 6 3. 1  e16 4. 18 5. 17/25 二、1. B 2. C 3. B 4. B 5. C 三、解：（1）设A = ‘从乙箱中取到1 件产品是一等品’ iB ‘从甲箱中恰好取到i 件一等品’ i  2,1,0 . 2 2 C 2i ",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2017,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2017_Final/Questions/pages_001-004.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2019_Final/Questions/pages_001-003.md",
+      "title": "2019 年深圳概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "dccc8aca5f7577337479556949f6732fb91e7dc27dc70ba164acf26933a1dfb7",
+      "source_name": "深圳/19-概率论-深圳-试题（含答案）.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "第 22 章附录 ： 2019 年秋哈尔滨工业大学 （ 深圳 ） 试卷 、 填空题 （ 每题 3 分 ， 共巧分 ） 设 B 为事件 ， 己知发生的概率为 0 ． 4 ， 不发生的概率为 0 ． 8 ， 中 至少一个事件发生的概率为 0 ， 5 ， 则召同时发生的概率为 设随机变量入服从 （ 0 ， 1 ） 区间上的均匀分布 ， 则入 2",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2019,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2019_Final/Answers/pages_004-011.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2019_Final/Answers/pages_004-011.md",
+      "title": "2019 年深圳概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "ocr_unverified",
+      "source_id": "dccc8aca5f7577337479556949f6732fb91e7dc27dc70ba164acf26933a1dfb7",
+      "source_name": "深圳/19-概率论-深圳-试题（含答案）.pdf",
+      "source_pages": [
+        4,
+        11
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "preview": "338 附答案 ： 、 填空题 （ 每题 3 分 ， 共巧分 ） I. 设 B 为事件 ， 己知发生的概率为 0 ． 4 ， 月不发生的概率为 0 ． 8 ， 中 至少一个事件发生的概率为 0 ， 5 ， 则同时发生的概率为 0 ． 1 证明按假设 ， P(A) = 0 ． 4 ， P(B) = 1 一 P （ 月 ） = 1 一 0 ．",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2019,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2019_Final/Questions/pages_001-003.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2021_Final/Questions/pages_001-009.md",
+      "title": "2021 年深圳概率论期末 · 试题",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "2a0ab280e2a910aed3ca6f72172d7a1dfc1a3aebd6e3c2fe560a8373818e72f2",
+      "source_name": "深圳/21-概率论-深圳-试题.pdf",
+      "source_pages": [
+        1,
+        9
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 线. . . . . . . . . 一、填空题(每题2 分，共20 分) .姓名 . . . . . 1. 设随机事件A, B 满足P(A) = P(B) = 34，P(A ∩B) = 23. 则P(A ∪B)",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2021,
+      "variant": null,
+      "role": "Questions",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2021_Final/Answers/pages_001-001.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2021_Final/Answers/pages_001-001.md",
+      "title": "2021 年深圳概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "80bee9385fbf54835dcdb3ddd7549b2f1db3efdfb4cbf85a82b0a255b347cd10",
+      "source_name": "深圳/21-概率论-深圳-答案.pdf",
+      "source_pages": [
+        1,
+        1
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "2021 概率论与数理统计试题参考答案（学⽣版） ⼀、填空题 5 11. , 6 6 12. 4 8 33. , 81 5 4. μ1σ22, σ21 + σ22 5. 240 6. 4,3 7. 5,100 18. ,1 9 9. 1,n −1 10. P(A) ≥0 （可列可加性公理）A1, …, An, … 互斥，则P(A1, …,",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2021,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2021_Final/Questions/pages_001-009.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2023_Final/Answers/pages_001-011.md",
+      "title": "2023 年深圳概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "227a7c0ef09633af673be2ff38153867eb99f6beac3e58119cd27896f328969e",
+      "source_name": "深圳/23-概率论-深圳-答案.pdf",
+      "source_pages": [
+        1,
+        11
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "哈尔滨工业大学（深圳） 概率论与数理统计 2023 年秋概率论与数理统计期末考试回忆版答案 编者：夏提雅 免责声明：本试题是在回忆版试题基础上编写的。 一、填空题（共10 小题，每小题2 分，共20 分） 答案速览 3 6 2 2 41. 2. 3. 100 4. n (1  ) 5. 1  5e 4 9 1 16. 7. 0.",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2023,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2023_Final/Questions_Recall/pages_001-008.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2023_Final/Questions_Recall/pages_001-008.md",
+      "title": "2023 年深圳概率论期末 · 试题（回忆版）",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "2957bd6610a60daa5d623d300db5d1baeb863083ede1ed7352375865791f5e9c",
+      "source_name": "深圳/23-概率论-深圳-试题（回忆版）.pdf",
+      "source_pages": [
+        1,
+        8
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "哈尔滨工业大学（深圳） 概率论与数理统计 2023 年秋概率论与数理统计期末考试回忆版试题 编者：夏提雅 参与回忆者：夏提雅、白云点上半清天、开润、Luweiyan、Rambler 免责声明：本试题是在离开考场后，回忆出来的，不存在任何作弊行为；本试题题干部分不 保证题干、选项与原题一致，但考察的中心思想一致。（考试时间：2023 年12",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2023,
+      "variant": null,
+      "role": "Questions_Recall",
+      "recall": true,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2023_Final/Answers/pages_001-011.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2024_Final/Answers/pages_001-012.md",
+      "title": "2024 年深圳概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "482e90626f3ebbabbce87d03fc265b154195a68e3a6a418544702da4d8e6e644",
+      "source_name": "深圳/24-概率论-深圳-答案.pdf",
+      "source_pages": [
+        1,
+        12
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "2024 年秋哈工大（深圳）概率论与数理统计试题A 参考答案 题目：Gaster、大半凉 题解：Ch. Ya. 为了保证题目的严谨性，部分题目的表述已经经过调整。 一、填空题（每题2 分） 1. P(A) = 0.4, P(B) = 0.5，且P(A ∪B) = 0.6，则P( ¯A ∪¯B) = ______. 已知P(A) = 0.4",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2024,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2024_Final/Questions_Recall/pages_001-008.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2024_Final/Questions_Recall/pages_001-008.md",
+      "title": "2024 年深圳概率论期末 · 试题（回忆版）",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "b10290454a29b988164f341dc84870fe58a32949d9a1dc7f36670855c75cb49f",
+      "source_name": "深圳/24-概率论-深圳-试题（回忆版）.pdf",
+      "source_pages": [
+        1,
+        8
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "哈尔滨工业大学（深圳） 概率论与数理统计A 2024 年秋概率论与数理统计试题A 回忆版 编者：Gaster；参与编辑：Gaster、大半凉（v1.8） 考试时间：2024 年12 月15 日16:00 ~ 18:00 免责声明：本试题是在离开考场后，回忆出来的，不存在任何作弊行为； 本试题不保证题干、选项与原题一致，但考察的中心思想一致",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2024,
+      "variant": null,
+      "role": "Questions_Recall",
+      "recall": true,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2024_Final/Answers/pages_001-012.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2025_Final/Questions_Recall/pages_001-002.md",
+      "title": "2025 年深圳概率论期末 · 试题（回忆版）",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "3c1382499ac837742b9f27b708fbdaed2de5e656c859a152c4ef41402a635dad",
+      "source_name": "深圳/25-概率论-深圳-试题（回忆版）.pdf",
+      "source_pages": [
+        1,
+        2
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "2025 年秋季学期概率论期末考试（回忆版） 选项是编的 一、填空题 （2 * 5） 1. 服从参数为 的指数分布， 则 ＜ ＞ 2. 随机变量 和 独立， ， ， 3. 总体 ，当 充分大时 按概率趋向于 4. 总体 ，样本均值为 ，在 未知的情况下 置信度为 的区间估计为 ，则 5. 设 。根据切比雪夫不等式， 二、选择题 (2 * ",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2025,
+      "variant": null,
+      "role": "Questions_Recall",
+      "recall": true,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2025_Final/Answers/pages_001-001.md"
+      ],
+      "pairing_level": "exam_collection"
+    },
+    {
+      "path": "Practice/Probability_and_Statistics/Exams/Shenzhen/2025_Final/Answers/pages_001-001.md",
+      "title": "2025 年深圳概率论期末 · 答案",
+      "kind": "exam",
+      "quality": "pdf_text_unverified",
+      "source_id": "363a8da95461b2fcd268e995c021300d3655aaf31b3feec8ea9fb6d452c869c7",
+      "source_name": "深圳/25-概率论-深圳-答案.pdf",
+      "source_pages": [
+        1,
+        1
+      ],
+      "methods": [
+        "pdf_text"
+      ],
+      "preview": "2025 年秋季学期概率论期末考试答案（群友版） 填空 选择 三，甲胜 ，乙胜 四， 五， 六， 七， 八， 是无偏估计 九，",
+      "keywords": [],
+      "campus": "深圳",
+      "year": 2025,
+      "variant": null,
+      "role": "Answers",
+      "recall": false,
+      "paired_paths": [
+        "Practice/Probability_and_Statistics/Exams/Shenzhen/2025_Final/Questions_Recall/pages_001-002.md"
+      ],
+      "pairing_level": "exam_collection"
+    }
+  ]
+}

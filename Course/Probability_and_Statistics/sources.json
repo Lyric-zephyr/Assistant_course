@@ -1,0 +1,46 @@
+{
+  "subject": "Probability_and_Statistics",
+  "format": "UTF-8 Markdown and JSON",
+  "no_original_binary_copies": true,
+  "sources": [
+    {
+      "id": "d0a607d733918b9cbedc24846ff57015f059a28d00f075c832da9b9b122fcd08",
+      "name": "[HIT教材]概率论与数理统计第三版.pdf",
+      "source_aliases": [
+        "[HIT教材]概率论与数理统计第三版.pdf"
+      ],
+      "page_count": 306,
+      "methods": {
+        "windows_ocr": 306
+      },
+      "output_paths": [
+        "Course/Probability_and_Statistics/Textbook/00_Introduction/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/01_Events_and_Probability/pages_037-039.md",
+        "Course/Probability_and_Statistics/Textbook/01_Events_and_Probability/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/02_Conditional_Probability_and_Independence/pages_058-060.md",
+        "Course/Probability_and_Statistics/Textbook/02_Conditional_Probability_and_Independence/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/03_Random_Variables_and_Distributions/pages_089-091.md",
+        "Course/Probability_and_Statistics/Textbook/03_Random_Variables_and_Distributions/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/04_Multivariate_Distributions/pages_122-125.md",
+        "Course/Probability_and_Statistics/Textbook/04_Multivariate_Distributions/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/05_Moments_and_Limit_Theorems/pages_158-161.md",
+        "Course/Probability_and_Statistics/Textbook/05_Moments_and_Limit_Theorems/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/06_Fundamentals_of_Statistics/pages_182-183.md",
+        "Course/Probability_and_Statistics/Textbook/06_Fundamentals_of_Statistics/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/07_Parameter_Estimation/pages_206-208.md",
+        "Course/Probability_and_Statistics/Textbook/07_Parameter_Estimation/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/08_Hypothesis_Testing/pages_231-232.md",
+        "Course/Probability_and_Statistics/Textbook/08_Hypothesis_Testing/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/09_ANOVA_and_Regression/pages_261-263.md",
+        "Course/Probability_and_Statistics/Textbook/09_ANOVA_and_Regression/chapter.md",
+        "Practice/Probability_and_Statistics/Textbook_Exercises/Answers/pages_264-272.md",
+        "Course/Probability_and_Statistics/Textbook/Front_Matter/pages_001-012.md",
+        "Course/Probability_and_Statistics/Textbook/Appendices/01_MATLAB/pages_273-277.md",
+        "Course/Probability_and_Statistics/Textbook/Appendices/02_Distributions/pages_278-283.md",
+        "Course/Probability_and_Statistics/Textbook/Appendices/03_Glossary/pages_284-288.md",
+        "Course/Probability_and_Statistics/Textbook/Appendices/04_Tables/pages_289-303.md",
+        "Course/Probability_and_Statistics/Textbook/References/pages_304-306.md"
+      ]
+    }
+  ]
+}
