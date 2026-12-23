@@ -1,0 +1,1689 @@
+{
+  "subject": "Linear_Algebra",
+  "import_date": "2026-12-23",
+  "format": "UTF-8 Markdown and JSON",
+  "no_original_binary_copies": true,
+  "originals_unchanged": true,
+  "source_entries": 69,
+  "source_pdf_pages": 480,
+  "archive_integrity": "Both supplied ZIP archives passed per-file CRC checks; UTF-8 filenames without the ZIP UTF-8 flag were recovered.",
+  "quality_note": "页面齐全不等同于公式逐式校对；OCR、图形和矩阵需要回查原件。补写答案另列并标明计算假设。",
+  "sources": [
+    {
+      "id": "a7d77d9e7643ec24f3dd62983fb0ee3cda828049546832b1e3a527541350dbed",
+      "name": "线性代数/16-深圳秋季期末考试（含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2153773,
+      "page_count": 8,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2016_Final/Questions/pages_001-005.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2016_Final/Answers/pages_006-008.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 5,
+        "pdf_text_layer": 3
+      }
+    },
+    {
+      "id": "8829e4cc920a7c25dd1bb93be6257ee9f60d810117ca995a0017a5a9792cde89",
+      "name": "线性代数/17-深圳秋季期中考试（含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 242626,
+      "page_count": 8,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2017_Midterm/Questions/pages_001-005.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2017_Midterm/Answers/pages_006-008.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 1,
+        "pdf_text_layer": 7
+      }
+    },
+    {
+      "id": "ab799d8f74cd5e828f84047a77da9aa3edd8210df2da76036d1f1cca7bb22c78",
+      "name": "线性代数/18-深圳2018级期中试题及答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 129316,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2018_Midterm/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2018_Midterm/Answers/pages_004-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 6
+      }
+    },
+    {
+      "id": "311b04b0dc533d8a1a0dbdac5b64ba2937c41d7ae7d24b9a29cd0e080ff37cc3",
+      "name": "线性代数/19-深圳期中改编模拟试题（整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 112242,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2019_Midterm_Mock/Questions/pages_001-002.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2019_Midterm_Mock/Answers/pages_003-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 5
+      }
+    },
+    {
+      "id": "7c60d7cd9f5119dfa3701b4fe7202a3e44060af92cbf92fa497470dd090ed982",
+      "name": "线性代数/19-深圳期末考试（整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 152068,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2019_Final/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2019_Final/Answers/pages_004-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 6
+      }
+    },
+    {
+      "id": "21381828accf27259835c9be7ab4e74cec91bebaed6d91dbbab6ca5d31e516a9",
+      "name": "线性代数/19-深圳秋季期中考试（A卷）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 181238,
+      "page_count": 4,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2019_Midterm_A/Questions/pages_001-004.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 2,
+        "pdf_text_layer": 2
+      }
+    },
+    {
+      "id": "8145bdf0fb9b55911eb338961a2c37083a32c49dc936040138b7ed3af73a0f56",
+      "name": "线性代数/19-深圳秋季期中考试（A卷）答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 138918,
+      "page_count": 2,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2019_Midterm_A/Answers/pages_001-002.md"
+      ],
+      "covered_pages": [
+        1,
+        2
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 2
+      }
+    },
+    {
+      "id": "a586c7cb408690632751e52de9d01d25d55e70878dfd79ba7715640a20443f6f",
+      "name": "线性代数/20-深圳2020级期中考试（整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 125576,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2020_Midterm/Questions/pages_001-002.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2020_Midterm/Answers/pages_003-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 5
+      }
+    },
+    {
+      "id": "2ab7286858484f7028d404c48d9114d3932730797ba571aa93e49cbfe3a8dae0",
+      "name": "线性代数/21-深圳秋季期中考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 119603,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2021_Midterm/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2021_Midterm/Answers/pages_003-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 5
+      }
+    },
+    {
+      "id": "87de5a601e40451931a48b590f7facedc448e45c4376beb55b7ab1f1f27d7ad6",
+      "name": "线性代数/22-2021秋季期末复习试卷（整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 164811,
+      "page_count": 8,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Unspecified_Campus/2021_Final_Review/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Unspecified_Campus/2021_Final_Review/Answers/pages_004-008.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 8
+      }
+    },
+    {
+      "id": "afdc8b76eb29df1180a73fe33702553b3e2413c5cb0416011004a50b90e2e11a",
+      "name": "线性代数/22-2022-2023学年秋季期末第二次模拟考（整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 141348,
+      "page_count": 9,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Unspecified_Campus/2022_Final_Mock_2/Questions/pages_001-004.md",
+        "Practice/Linear_Algebra/Exams/Unspecified_Campus/2022_Final_Mock_2/Answers/pages_005-009.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 9
+      }
+    },
+    {
+      "id": "6985a7840949c2f2d66aea89d84f2745c89ad6f0d9a00354c8809624ba626ccc",
+      "name": "线性代数/22-本部2022-2023学年秋季期末考试（B，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 1827226,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2022_Final_B/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2022_Final_B/Answers/pages_004-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 3,
+        "pdf_text_layer": 1,
+        "pdf_text_and_windows_ocr": 1
+      }
+    },
+    {
+      "id": "f45ed80feb04e7073953ca7268e213d245f2ad4e41482739bacdffa19666d1d5",
+      "name": "线性代数/22-本部2022-2023学年秋季期末考试（C，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 1865850,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2022_Final_C/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2022_Final_C/Answers/pages_004-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 3,
+        "pdf_text_layer": 1,
+        "pdf_text_and_windows_ocr": 1
+      }
+    },
+    {
+      "id": "0b0cfe64d1ec05bc43570ea95ad559bf8279f22dcdbe26389205f63f52d4d0ce",
+      "name": "线性代数/22-本部2022-2023学年秋季期末考试（D，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 1919050,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2022_Final_D/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2022_Final_D/Answers/pages_004-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 3,
+        "pdf_text_layer": 1,
+        "pdf_text_and_windows_ocr": 1
+      }
+    },
+    {
+      "id": "c2b9ba656e4eb1627cb6bdb4db991bf453b86def54c4c078218bda1ae322cd2e",
+      "name": "线性代数/22-本部2022-2023学年秋季期末考试（E，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 1752427,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2022_Final_E/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2022_Final_E/Answers/pages_004-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 3,
+        "pdf_text_layer": 1,
+        "pdf_text_and_windows_ocr": 1
+      }
+    },
+    {
+      "id": "759065e63d8015efe29edec9dc923763be97f0abe878866d8490caa8db2e7f46",
+      "name": "线性代数/22-本部2022-2023学年秋季期末考试（X，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 1765196,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2022_Final_X/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2022_Final_X/Answers/pages_004-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 3,
+        "pdf_text_layer": 1,
+        "pdf_text_and_windows_ocr": 1
+      }
+    },
+    {
+      "id": "7b97f16ab531ab83bb50d6e75956e549e6f24410c8e6774bea86e01b22706e89",
+      "name": "线性代数/22-深圳2021学年秋季期末考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 158486,
+      "page_count": 8,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2021_Final_Held_2022/Questions/pages_001-004.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2021_Final_Held_2022/Answers/pages_005-008.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 8
+      }
+    },
+    {
+      "id": "59348d1850bbe5907cee9503fffe9bbf9358200160512b4a299c2b77892b56b1",
+      "name": "线性代数/22-深圳秋季期中考试（含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 112564,
+      "page_count": 10,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2022_Midterm/Questions_and_Solutions/pages_001-005.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2022_Midterm/Questions_and_Solutions/pages_006-010.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 10
+      }
+    },
+    {
+      "id": "c86ec7ecf76834f7ff3763ac60acfcb54b1897b69143785d7b016fce510bb6a9",
+      "name": "线性代数/22-深圳秋季期末考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 155111,
+      "page_count": 8,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2022_Final/Questions/pages_001-004.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2022_Final/Answers/pages_005-008.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 8
+      }
+    },
+    {
+      "id": "b1dfbc6d35fdbb18b70913feb3c6776c8b6f52eb2a337fd48aaad36e5f7f7dae",
+      "name": "线性代数/23-本部2023-2024学年秋季期末考试（B，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2384621,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_B/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_B/Answers/pages_004-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 4,
+        "windows_ocr": 1
+      }
+    },
+    {
+      "id": "7672bbef51b40d7b52ae84ca204cbf3ddd8253a78b96da78c30f683001f80c17",
+      "name": "线性代数/23-本部2023-2024学年秋季期末考试（C，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2324450,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_C/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_C/Answers/pages_004-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 4,
+        "windows_ocr": 1
+      }
+    },
+    {
+      "id": "f6f2f85c36736f1bc036fdf4fa5f8e493be3b4a200e6feff9d2e40a53ea1426c",
+      "name": "线性代数/23-本部2023-2024学年秋季期末考试（D，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2346458,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_D/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_D/Answers/pages_004-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 4,
+        "windows_ocr": 1
+      }
+    },
+    {
+      "id": "8dd5271dd14c2cd9b32f9f8057641c1e7a18bcba9030840a3d126314a3b2ad95",
+      "name": "线性代数/23-本部2023-2024学年秋季期末考试（E，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2362467,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_E/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_E/Answers/pages_004-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 4,
+        "windows_ocr": 1
+      }
+    },
+    {
+      "id": "c7c5ec0321220b990e939ec95e0fadaac141af5388bcb3df1ffd36b5e4418ece",
+      "name": "线性代数/23-本部2023-2024学年秋季期末考试（P，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2195965,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_P/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_P/Answers/pages_004-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 4,
+        "windows_ocr": 1
+      }
+    },
+    {
+      "id": "5146018438c52386751024c49ca7f17cab79e029efbce0d1b0d590f441557a85",
+      "name": "线性代数/23-本部2023-2024学年秋季期末考试（X，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2273917,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_X/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2023_Final_X/Answers/pages_004-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 4,
+        "windows_ocr": 1
+      }
+    },
+    {
+      "id": "c5feb698743c38713c1fe130d0082c7b24bb78de3e708a2660cae8d038d2ddb3",
+      "name": "线性代数/23-深圳秋季期中考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 154919,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2023_Midterm/Questions/pages_001-002.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2023_Midterm/Answers/pages_003-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 5
+      }
+    },
+    {
+      "id": "57043d0edeb41c8d7defa0bdc3f41c9092bc01b34d71fb55a3fd17da31099901",
+      "name": "线性代数/23-深圳秋季期末考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 257380,
+      "page_count": 9,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2023_Final/Questions/pages_001-004.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2023_Final/Answers/pages_005-009.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 9
+      }
+    },
+    {
+      "id": "7e08d7dcb169473bb4c0453e965411160a788ddbbaff5e2df9ec69cd07c6b186",
+      "name": "线性代数/24-本部2024-2025学年秋季期末考试（B，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2618425,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_B/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_B/Answers/pages_004-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 6
+      }
+    },
+    {
+      "id": "282b6b35e511e92db4da85e853c601737d7311ad95eb1f0fa5e2f82d0a985a2f",
+      "name": "线性代数/24-本部2024-2025学年秋季期末考试（C，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2617345,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_C/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_C/Answers/pages_004-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 6
+      }
+    },
+    {
+      "id": "94b911703df5064a55186223ce259fa5b10d74fffe747ade32a8f7a9149b8fa3",
+      "name": "线性代数/24-本部2024-2025学年秋季期末考试（D，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2650277,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_D/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_D/Answers/pages_004-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 6
+      }
+    },
+    {
+      "id": "203d6e7079c9688e433ffa81618de73d6da8c7798d4930e9c16bf3c656d628fb",
+      "name": "线性代数/24-本部2024-2025学年秋季期末考试（E，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2602428,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_E/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_E/Answers/pages_004-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 6
+      }
+    },
+    {
+      "id": "edc0e90be01c6227cc0630c5b96a23bfc877b2ef818967354102a41be969cfbc",
+      "name": "线性代数/24-本部2024-2025学年秋季期末考试（P，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2456719,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_P/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_P/Answers/pages_004-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 6
+      }
+    },
+    {
+      "id": "51065ac46c9858b54a7c63624b63890f951a8bdda3b6dc98070a762cd3c1027d",
+      "name": "线性代数/24-本部2024-2025学年秋季期末考试（X，含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2489341,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_X/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Main_Campus/2024_Final_X/Answers/pages_004-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 6
+      }
+    },
+    {
+      "id": "f38139bcbb363ccefca39c2f8fc370b437b9248155c2bf5293d7bb97aafe32cf",
+      "name": "线性代数/24-深圳秋季期中考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 245460,
+      "page_count": 8,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2024_Midterm/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2024_Midterm/Answers/pages_004-008.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 8
+      }
+    },
+    {
+      "id": "9cf65e943ae4ff9f20fe346372c23e06eb868a53abc9bd75038f2fd05422cf57",
+      "name": "线性代数/24-深圳秋季期末考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 172283,
+      "page_count": 9,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2024_Final/Questions/pages_001-004.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2024_Final/Answers/pages_005-009.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 9
+      }
+    },
+    {
+      "id": "c30d6f450c8cb0f153ef5666c0d0c0bb6aedb490094fed1679b7a6cf5c3855a3",
+      "name": "线性代数/25-深圳秋季期中考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 135145,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2025_Midterm/Questions/pages_001-002.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2025_Midterm/Answers/pages_003-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 5
+      }
+    },
+    {
+      "id": "766f86667bb268fb1a5ad0ec6a3ec981af5303a7f81d8490328f0a0d6478859b",
+      "name": "线性代数/26-深圳2025学年秋季期末考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 176011,
+      "page_count": 7,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2025_Final_Held_2026/Questions/pages_001-003.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2025_Final_Held_2026/Answers/pages_004-007.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 7
+      }
+    },
+    {
+      "id": "cb2b6e67cec6e98411d8e21d53e29535f858374f8a745092b82df5c0914fbc78",
+      "name": "线性代数/参考/16-深圳秋季期末考试（含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 2039429,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2016_Final/References/Original_Questions/Questions_and_Solutions/pages_001-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 5
+      }
+    },
+    {
+      "id": "374ea8bc1689132a1f453fe0a6705c13c1d81fe226007491a632da4bf2a75b8d",
+      "name": "线性代数/参考/17-深圳秋季期中考试（含答案）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 132827,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2017_Midterm/References/Original_Questions/Questions_and_Solutions/pages_001-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 1,
+        "pdf_text_layer": 4
+      }
+    },
+    {
+      "id": "2a303dc133ad2e146282b185b93918aea3d9b14dda05d4b149eb471a2af68c50",
+      "name": "线性代数/参考/19-深圳期中改编模拟试题（整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 169930,
+      "page_count": 2,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2019_Midterm_Mock/References/Original_Answers/Answers/pages_001-002.md"
+      ],
+      "covered_pages": [
+        1,
+        2
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 2
+      }
+    },
+    {
+      "id": "21a31d41390d847ae2ba240689b41ea8e688839b6f1759ce0b5e37504f7766e0",
+      "name": "线性代数/参考/19-深圳期中改编模拟试题（整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 163798,
+      "page_count": 4,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2019_Midterm_Mock/References/Original_Questions/Questions/pages_001-004.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 2,
+        "pdf_text_layer": 2
+      }
+    },
+    {
+      "id": "d0b23cd6d7021a6b280a9a38ed5ff21408078a6acd5640665488f0c6bc52e2aa",
+      "name": "线性代数/参考/19-深圳期末考试（整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 10722133,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2019_Final/References/Original_Answers/Answers/pages_001-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 5
+      }
+    },
+    {
+      "id": "324fd369cfe80410a0240379539daae2fe23ea4828853a55c8853367c9607cdb",
+      "name": "线性代数/参考/19-深圳期末考试（整理版）-原讲解.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 47918,
+      "page_count": 1,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2019_Final/References/Original_Explanation/Questions_and_Solutions/pages_001-001.md"
+      ],
+      "covered_pages": [
+        1
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 1
+      }
+    },
+    {
+      "id": "7a9cc5e7cebd885a283ad679d49acb439e17e0412ff3f8f9f81556e59ff67bbf",
+      "name": "线性代数/参考/19-深圳期末考试（整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 1100632,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2019_Final/References/Original_Questions/Questions/pages_001-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 5
+      }
+    },
+    {
+      "id": "a83d484e3f3696b13397ef0d03c98e2672eab6b83e2c098a97e35bddaaaa273c",
+      "name": "线性代数/参考/20-深圳2020级期中考试（整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 432871,
+      "page_count": 2,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2020_Midterm/References/Original_Answers/Answers/pages_001-002.md"
+      ],
+      "covered_pages": [
+        1,
+        2
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 1,
+        "pdf_text_and_windows_ocr": 1
+      }
+    },
+    {
+      "id": "63f833367701bad80c860efb74a1a150967d4e2f77146a0db1a3d557adedac91",
+      "name": "线性代数/参考/20-深圳2020级期中考试（整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 570171,
+      "page_count": 4,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2020_Midterm/References/Original_Questions/Questions/pages_001-004.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 4
+      }
+    },
+    {
+      "id": "ed7a8c94bb94dda2824e88707c9d2a765a0bba1beb12645e7420fd1c7ae2c715",
+      "name": "线性代数/参考/21-深圳秋季期中考试（回忆整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 283148,
+      "page_count": 4,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2021_Midterm/References/Original_Answers/Answers/pages_001-004.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 4
+      },
+      "rights_note": "原文含不向工大以外传播的说明；本次仅本地整理，公开分发前须核对授权。"
+    },
+    {
+      "id": "38a26fcffe585aba808d48c77870a27d0b882b77882d8e41c3750d6702fe463a",
+      "name": "线性代数/参考/21-深圳秋季期中考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 151383,
+      "page_count": 3,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2021_Midterm/References/Original_Questions/Questions/pages_001-003.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 3
+      }
+    },
+    {
+      "id": "bf619577af51b4a41e775403878ad5f0f11d745e1a319b3bcc4e25933e6bc99d",
+      "name": "线性代数/参考/22-2021秋季期末复习试卷（整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 305204,
+      "page_count": 8,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Unspecified_Campus/2021_Final_Review/References/Original_Answers/Answers/pages_001-004.md",
+        "Practice/Linear_Algebra/Exams/Unspecified_Campus/2021_Final_Review/References/Original_Answers/Answers/pages_005-008.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 4,
+        "pdf_text_layer": 4
+      }
+    },
+    {
+      "id": "3a8fb1f773ddd83a43487d6bf3a7a975590d6495c052d557027e60d6c4df307a",
+      "name": "线性代数/参考/22-2021秋季期末复习试卷（整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 166912,
+      "page_count": 3,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Unspecified_Campus/2021_Final_Review/References/Original_Questions/Questions/pages_001-003.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 3
+      }
+    },
+    {
+      "id": "96bc53966a896521e11b515f0496feaf0f9946c1a696408c887e50d01184bcaf",
+      "name": "线性代数/参考/22-2022-2023学年秋季期末第二次模拟考（整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 1241830,
+      "page_count": 10,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Unspecified_Campus/2022_Final_Mock_2/References/Original_Answers/Answers/pages_001-005.md",
+        "Practice/Linear_Algebra/Exams/Unspecified_Campus/2022_Final_Mock_2/References/Original_Answers/Answers/pages_006-010.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 5,
+        "windows_ocr": 5
+      }
+    },
+    {
+      "id": "6d6595a996ed670e6a69095b673eaaed090dfc97aa960d318f2fe36e0f9a7845",
+      "name": "线性代数/参考/22-2022-2023学年秋季期末第二次模拟考（整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 418647,
+      "page_count": 4,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Unspecified_Campus/2022_Final_Mock_2/References/Original_Questions/Questions/pages_001-004.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 4
+      }
+    },
+    {
+      "id": "3f9fdea5de89c92def652216e143a6b164173e2187c8fb53b4b6a3d002e86b61",
+      "name": "线性代数/参考/22-深圳2021学年秋季期末考试（回忆整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 216172,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2021_Final_Held_2022/References/Original_Answers/Answers/pages_001-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 4,
+        "pdf_text_layer": 1
+      }
+    },
+    {
+      "id": "1acf50b84f9acd162c8927e82bed3ad9398fb15de6b6b4d029f44233201ecb76",
+      "name": "线性代数/参考/22-深圳2021学年秋季期末考试（回忆整理版）-原讲解.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 4879795,
+      "page_count": 8,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2021_Final_Held_2022/References/Original_Explanation/Questions_and_Solutions/pages_001-005.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2021_Final_Held_2022/References/Original_Explanation/Questions_and_Solutions/pages_006-008.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 8
+      }
+    },
+    {
+      "id": "dc58b0defeaf24524899311b665d16ff39c8e49226a8f72ae1f09e6652fb919f",
+      "name": "线性代数/参考/22-深圳2021学年秋季期末考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 147277,
+      "page_count": 3,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2021_Final_Held_2022/References/Original_Questions/Questions/pages_001-003.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 3
+      }
+    },
+    {
+      "id": "6fd69d46d9e55dc9221eea124178971a2f8e55173270144492944d76f3a6baa2",
+      "name": "线性代数/参考/22-深圳秋季期末考试（回忆整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 48690,
+      "page_count": 2,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2022_Final/References/Original_Answers/Answers/pages_001-002.md"
+      ],
+      "covered_pages": [
+        1,
+        2
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 2
+      }
+    },
+    {
+      "id": "4358f00d718b998eb4e73f9f1eb90a11266854028198d4ff3bbf1e7dc38b99c9",
+      "name": "线性代数/参考/22-深圳秋季期末考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 147233,
+      "page_count": 4,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2022_Final/References/Original_Questions/Questions/pages_001-004.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 4
+      }
+    },
+    {
+      "id": "85b2a8858ff131fadaf461da563d4f8199eaca58d720b9ca2ce66288ae06679d",
+      "name": "线性代数/参考/23-深圳秋季期中考试（回忆整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 225194,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2023_Midterm/References/Original_Answers/Answers/pages_001-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 5
+      }
+    },
+    {
+      "id": "9407c8b2219c0112d1bcf96d57e45c336a7456fbbbcd23778fb9b40a3bdd0aee",
+      "name": "线性代数/参考/23-深圳秋季期中考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 227698,
+      "page_count": 2,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2023_Midterm/References/Original_Questions/Questions/pages_001-002.md"
+      ],
+      "covered_pages": [
+        1,
+        2
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 2
+      }
+    },
+    {
+      "id": "2c54d8acbcf788ca5fda3774961cc060d06d243c21ebee164a3c502ade599f76",
+      "name": "线性代数/参考/23-深圳秋季期末考试（回忆整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 263151,
+      "page_count": 8,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2023_Final/References/Original_Answers/Answers/pages_001-005.md",
+        "Practice/Linear_Algebra/Exams/Shenzhen/2023_Final/References/Original_Answers/Answers/pages_006-008.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 8
+      }
+    },
+    {
+      "id": "45935682b77430cd8d69e5171f6c02a8579d1e4849dbb1f8ef77d8306139e17a",
+      "name": "线性代数/参考/23-深圳秋季期末考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 243488,
+      "page_count": 4,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2023_Final/References/Original_Questions/Questions/pages_001-004.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 4
+      }
+    },
+    {
+      "id": "e5223d14c240e5a33b82e30216c9da702e57e4eb1619c4f578a8edc771099008",
+      "name": "线性代数/参考/24-深圳秋季期中考试（回忆整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 1220676,
+      "page_count": 4,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2024_Midterm/References/Original_Answers/Answers/pages_001-004.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 4
+      }
+    },
+    {
+      "id": "7e04d19ecb13cbf6e7e8f0f66c37b72627b71179355542804d7a7b6cbc7142d6",
+      "name": "线性代数/参考/24-深圳秋季期中考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 207476,
+      "page_count": 2,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2024_Midterm/References/Original_Questions/Questions/pages_001-002.md"
+      ],
+      "covered_pages": [
+        1,
+        2
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 2
+      }
+    },
+    {
+      "id": "a16d49d6722657561b2a6364b0fb1814b121cbc00227cbb0ccbc7271e2b0d442",
+      "name": "线性代数/参考/24-深圳秋季期末考试（回忆整理版）-原答案.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 350961,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2024_Final/References/Original_Answers/Answers/pages_001-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 5
+      }
+    },
+    {
+      "id": "c9698ecee9d28e3a7091cb533ee6a068335ec649188e16104f62b08d60e70273",
+      "name": "线性代数/参考/24-深圳秋季期末考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 293050,
+      "page_count": 3,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2024_Final/References/Original_Questions/Questions/pages_001-003.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 3
+      }
+    },
+    {
+      "id": "38818fc05684fead438d4359270864cc0085779a368e1026d0a869dcb5711e1c",
+      "name": "线性代数/参考/25-深圳秋季期中考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 65457,
+      "page_count": 3,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2025_Midterm/References/Original_Questions/Questions/pages_001-003.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 3
+      }
+    },
+    {
+      "id": "72eaa40fc98053bf9473d0fff1c11b7d95b7e748f573da844dbc05fe9b4a1956",
+      "name": "线性代数/参考/26-深圳2025学年秋季期末考试（回忆整理版）.pdf",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 68620,
+      "page_count": 3,
+      "output_paths": [
+        "Practice/Linear_Algebra/Exams/Shenzhen/2025_Final_Held_2026/References/Original_Questions/Questions/pages_001-003.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 3
+      }
+    },
+    {
+      "id": "07ceada48691fe9e5f1346b4eed5528d5cf2519c58a6fd5745b9346385b23689",
+      "name": "HITSZ线性代数复习全书修復版.pdf",
+      "archive": null,
+      "bytes": 9154236,
+      "page_count": 128,
+      "output_paths": [
+        "Course/Linear_Algebra/Review_Book/00_Front_Matter/Reference/pages_001-004.md",
+        "Course/Linear_Algebra/Review_Book/00_Quick_Reference/Reference/pages_005-007.md",
+        "Course/Linear_Algebra/Review_Book/01_determinants/Reference/pages_008-010.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/01_determinants/Questions_and_Solutions/pages_011-015.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/01_determinants/Questions_and_Solutions/pages_016-020.md",
+        "Course/Linear_Algebra/Review_Book/02_matrices/Reference/pages_021-024.md",
+        "Course/Linear_Algebra/Review_Book/02_matrices/Reference/pages_025-026.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_027-031.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_032-036.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_037-041.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_042-046.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_047-050.md",
+        "Course/Linear_Algebra/Review_Book/03_analytic_geometry/Reference/pages_051-053.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/03_analytic_geometry/Questions_and_Solutions/pages_054-058.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/03_analytic_geometry/Questions_and_Solutions/pages_059-062.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/03_analytic_geometry/Questions_and_Solutions/pages_063-064.md",
+        "Course/Linear_Algebra/Review_Book/04_vector_spaces/Reference/pages_065-068.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/04_vector_spaces/Questions_and_Solutions/pages_069-072.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/04_vector_spaces/Questions_and_Solutions/pages_073-076.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/04_vector_spaces/Questions_and_Solutions/pages_077-080.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/04_vector_spaces/Questions_and_Solutions/pages_081-082.md",
+        "Course/Linear_Algebra/Review_Book/05_linear_systems/Reference/pages_083-086.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/05_linear_systems/Questions_and_Solutions/pages_086-090.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/05_linear_systems/Questions_and_Solutions/pages_091-095.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/05_linear_systems/Questions_and_Solutions/pages_096-100.md",
+        "Course/Linear_Algebra/Review_Book/06_eigenvalues/Reference/pages_101-102.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/06_eigenvalues/Questions_and_Solutions/pages_103-107.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/06_eigenvalues/Questions_and_Solutions/pages_108-111.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/06_eigenvalues/Questions_and_Solutions/pages_112-114.md",
+        "Course/Linear_Algebra/Review_Book/08_quadratic_forms/Reference/pages_115-116.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/08_quadratic_forms/Questions_and_Solutions/pages_117-121.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/08_quadratic_forms/Questions_and_Solutions/pages_122-125.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/08_quadratic_forms/Questions_and_Solutions/pages_126-128.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 128
+      }
+    },
+    {
+      "id": "faabc46d9fe575736c32da595d99077cf6caabf821520ee8392301033acfcfb3",
+      "name": "说明.txt",
+      "archive": "线性代数试卷合集-2026-11-13.zip",
+      "bytes": 100,
+      "page_count": null,
+      "output_paths": [
+        "Practice/Linear_Algebra/archive_notes.md"
+      ]
+    }
+  ],
+  "coverage_scope": "For each source, coverage includes its listed output_paths in both Course and Practice."
+}

@@ -1,0 +1,511 @@
+{
+  "subject": "Higher_Mathematics",
+  "import_date": "2026-12-23",
+  "format": "UTF-8 Markdown and JSON",
+  "no_original_binary_copies": true,
+  "originals_unchanged": true,
+  "source_entries": 21,
+  "source_pdf_pages": 128,
+  "archive_integrity": "Both supplied ZIP archives passed per-file CRC checks; UTF-8 filenames without the ZIP UTF-8 flag were recovered.",
+  "quality_note": "页面齐全不等同于公式逐式校对；OCR、图形和矩阵需要回查原件。补写答案单独存放。",
+  "sources": [
+    {
+      "id": "1c88748ccdf57c88ef4c0fca16d7ba96656c229af5f5d177eaac5631a257fd1b",
+      "name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 4682850,
+      "page_count": 15,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2012_Final/Questions/pages_001-002.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2013_Final/Questions/pages_003-004.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2014_Final/Questions/pages_005-005.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2015_Final/Questions/pages_006-006.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2016_Final/Questions/pages_007-007.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2017_Final/Questions/pages_008-008.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2018_Final/Questions/pages_009-009.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2019_Final/Questions/pages_010-011.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2020_Final/Questions/pages_012-013.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2021_Final/Questions/pages_014-015.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 15
+      }
+    },
+    {
+      "id": "4ab78a6ed504b5fd0f251c5bfad4b9c82c4b51866c8437767bcbb23b0909a100",
+      "name": "微积分A期末真题合集/本部/微积分A本部期末考22-23年.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 1927813,
+      "page_count": 7,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2023_Final/Questions/pages_001-002.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2022_Final/Questions/pages_003-007.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2022_Final/Generated_Answers/solutions.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2023_Final/Generated_Answers/solutions.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 5,
+        "manual_visual_transcription": 2
+      }
+    },
+    {
+      "id": "ca54b994963b80193876fefd023bc9962666d5df9aa3212b9b53e25d76e68395",
+      "name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年（答案）.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 5366406,
+      "page_count": 22,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2012_Final/Answers/pages_001-002.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2013_Final/Answers/pages_003-004.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2014_Final/Answers/pages_005-006.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2015_Final/Answers/pages_007-008.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2016_Final/Answers/pages_009-010.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2017_Final/Answers/pages_011-012.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2018_Final/Answers/pages_013-015.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2019_Final/Answers/pages_016-018.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2020_Final/Answers/pages_019-020.md",
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2021_Final/Answers/pages_021-022.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "windows_ocr": 22
+      }
+    },
+    {
+      "id": "399e1f556d48d4749af3dd5aab6bc7b4ab44db154822c915ac807f976df53739",
+      "name": "微积分A期末真题合集/深圳/2024高数答案.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 103192,
+      "page_count": 2,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2024_Final/Answers/pages_001-002.md"
+      ],
+      "covered_pages": [
+        1,
+        2
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 1,
+        "pdf_text_layer": 1
+      }
+    },
+    {
+      "id": "2020a70433b59ff35063153a30b107643360e803752febc39c3b25696ff380fd",
+      "name": "微积分A期末真题合集/深圳/2018_高等数学A_期末试题.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 155288,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2018_Final/Questions/pages_001-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 1,
+        "pdf_text_layer": 4
+      }
+    },
+    {
+      "id": "1880d63a8f6a2fbc64a7db807378aeb77952dd64577d17dfc37fcd71c2a1bf14",
+      "name": "微积分A期末真题合集/深圳/2017_高等数学A_期末试题.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 161682,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Questions/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Questions/pages_006-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 1,
+        "pdf_text_layer": 5
+      }
+    },
+    {
+      "id": "10aa50fcc4a84ecaf1e8a14d1202193a61f86b3f54c1ecb8bf9505641af35867",
+      "name": "微积分A期末真题合集/深圳/2023_微积分A_期末_回忆版试卷.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 210085,
+      "page_count": 4,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2023_Final/Questions/pages_001-004.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 4
+      }
+    },
+    {
+      "id": "2fb4b3d072099c4067e809c9fd11ef7abab511d320d5d4a6d3da750e74bcf71d",
+      "name": "微积分A期末真题合集/深圳/2019_高等数学A_期末试题.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 163898,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Questions/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Questions/pages_006-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 1,
+        "pdf_text_layer": 5
+      }
+    },
+    {
+      "id": "bdded3814f35b01d770fce5ab1854f8d9b2da0162231c3a2aec1f523c1221c7f",
+      "name": "微积分A期末真题合集/深圳/2024年秋季学期高数期末考试（回忆版）.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 214961,
+      "page_count": 2,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2024_Final/Questions/pages_001-002.md"
+      ],
+      "covered_pages": [
+        1,
+        2
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 2
+      }
+    },
+    {
+      "id": "ef6ed2faff7b62727926ce2c69ac4c8dad6e739105d35589874f4192d8aa9b18",
+      "name": "微积分A期末真题合集/深圳/2019_高等数学A_期末答案.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 168143,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Answers/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Answers/pages_006-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 4,
+        "pdf_text_and_windows_ocr": 2
+      }
+    },
+    {
+      "id": "2e95a6e95a8dc146e21a7b9b42ed89ab31b5196a86b8e5475705e0ac225a5f99",
+      "name": "微积分A期末真题合集/深圳/2022_微积分A_期末答案 .pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 177448,
+      "page_count": 8,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Answers/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Answers/pages_006-008.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 7,
+        "pdf_text_and_windows_ocr": 1
+      }
+    },
+    {
+      "id": "aa73921b1bf732249020229a2249a95b777117fcd33bc77a1e42ba8605d2759b",
+      "name": "微积分A期末真题合集/深圳/2018_高等数学A_期末答案.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 110451,
+      "page_count": 4,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2018_Final/Answers/pages_001-004.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 4
+      }
+    },
+    {
+      "id": "d582459477a368e8d648e4b99290b8b9c0e0c85bdd64984efbdf63c3228e8772",
+      "name": "微积分A期末真题合集/深圳/2017_高等数学A_期末答案.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 299252,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Answers/pages_001-004.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Answers/pages_005-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 5,
+        "pdf_text_layer": 1
+      }
+    },
+    {
+      "id": "2f14e5720f085c68a605dfef415ce3056147c022996cbea99bfec0c0e461d3e5",
+      "name": "微积分A期末真题合集/深圳/2023_微积分A_期末_参考答案.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 244512,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2023_Final/Answers/pages_001-004.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2023_Final/Answers/pages_005-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 4,
+        "pdf_text_and_windows_ocr": 2
+      }
+    },
+    {
+      "id": "c96d52b92197a0cbf41d674c4c18bfa7e2e8572c3e51341e9f0035aa09f29e0b",
+      "name": "微积分A期末真题合集/深圳/2021_高等数学A_期末试题.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 187982,
+      "page_count": 3,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2021_Final/Questions/pages_001-003.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 3
+      },
+      "rights_note": "原文含不向工大以外传播的说明；本次仅本地整理，公开分发前须核对授权。"
+    },
+    {
+      "id": "198d65f09de0a45f1284f0c99b2c5613f7fa55503e6c610ac765a8213fc4a3d6",
+      "name": "微积分A期末真题合集/深圳/2020_高等数学A_期末试题.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 161611,
+      "page_count": 6,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2020_Final/Questions/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2020_Final/Questions/pages_006-006.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 1,
+        "pdf_text_layer": 5
+      }
+    },
+    {
+      "id": "cbb610a67873f5a00923b384767508380d9b3e9d893ab2d6c158866f1d92b55b",
+      "name": "微积分A期末真题合集/深圳/2020_高等数学A_期末答案.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 264123,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2020_Final/Answers/pages_001-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_and_windows_ocr": 4,
+        "pdf_text_layer": 1
+      }
+    },
+    {
+      "id": "0bab6b9c0df479a53a3ac3afdca6e5b5fc851feedd14b93cdeaa0f2251efac5c",
+      "name": "微积分A期末真题合集/深圳/2022_微积分A_期末试题.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 166897,
+      "page_count": 10,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Questions/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Questions/pages_006-010.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 9,
+        "windows_ocr": 1
+      }
+    },
+    {
+      "id": "914321de01abfd8c3670f63d9adac34b501851178e98a235c43a6fa9c07933ef",
+      "name": "微积分A期末真题合集/深圳/2021_高等数学A_期末答案.pdf",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 223834,
+      "page_count": 5,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2021_Final/Answers/pages_001-005.md"
+      ],
+      "covered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "coverage_status": "all_source_pages_included",
+      "methods": {
+        "pdf_text_layer": 4,
+        "pdf_text_and_windows_ocr": 1
+      },
+      "rights_note": "原文含不向工大以外传播的说明；本次仅本地整理，公开分发前须核对授权。"
+    },
+    {
+      "id": "b98f3eeebeb77fe881e24775f5007c03484c574033043a995a618c9280a1b53c",
+      "name": "微积分A期末真题合集/考察频率表.xlsx",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 11636,
+      "page_count": null,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Reference/exam_frequency.md"
+      ]
+    },
+    {
+      "id": "d18529cd651e41530c5c2888bcde1f9d80fa1b9af49fc4b5d252f394d358a320",
+      "name": "微积分A期末真题合集/考察频率表（期末考）.png",
+      "archive": "微积分A期末真题合集 2.zip",
+      "bytes": 428183,
+      "page_count": null,
+      "output_paths": [
+        "Practice/Higher_Mathematics/Reference/exam_frequency.md"
+      ],
+      "handling": "same_frequency_table_image; spreadsheet_used_as_text_source"
+    }
+  ],
+  "coverage_scope": "For each source, coverage includes its listed output_paths in both Course and Practice."
+}

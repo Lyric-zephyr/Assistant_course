@@ -1,0 +1,510 @@
+{
+  "subject": "Linear_Algebra",
+  "encoding": "UTF-8",
+  "version": 1,
+  "page_numbering": "Original PDF pages, 1-based",
+  "items": [
+    {
+      "path": "Course/Linear_Algebra/Review_Book/00_Front_Matter/Reference/pages_001-004.md",
+      "title": "复习全书 · 使用说明及目录",
+      "kind": "archive",
+      "role": "Reference",
+      "source_id": "07ceada48691fe9e5f1346b4eed5528d5cf2519c58a6fd5745b9346385b23689",
+      "source_name": "HITSZ线性代数复习全书修復版.pdf",
+      "source_pages": [
+        1,
+        4
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "01_determinants",
+        "02_matrices",
+        "03_analytic_geometry",
+        "04_vector_spaces",
+        "05_linear_systems",
+        "06_eigenvalues",
+        "08_quadratic_forms"
+      ],
+      "keywords": [
+        "行列式",
+        "展开",
+        "范德蒙德",
+        "矩阵",
+        "伴随",
+        "分块",
+        "秩",
+        "向量积",
+        "数量积",
+        "混合积",
+        "平面",
+        "直线",
+        "夹角",
+        "距离",
+        "曲面",
+        "线性相关",
+        "向量组",
+        "欧氏空间",
+        "基",
+        "施密特",
+        "线性方程组",
+        "通解",
+        "同解",
+        "矩阵方程"
+      ],
+      "preview": "H A R B I N I N S T I T U T E O F T E C H N O L O G Y · S H E N Z H E N 大一上学期 · 期末与期中系统复习资料 线性代数 复习全书 第 1–8 章完整精编（不含第 7 章） 基于 HITSZ 矩阵总结 PPT（18 页 / 32 图） 与 2016–2026 年深圳校区及哈工大本部共 37 套真题/模拟卷 逐页视觉整理、跨卷深度去重、SymPy 独立验算精编而成。 ",
+      "characters": 4330,
+      "sha256": "a1aa61c7585dc52727b65426d00d85108817b281140c2e642533a72052101c2d",
+      "group": "book_front",
+      "version": "provided_primary",
+      "paired_paths": [],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Course/Linear_Algebra/Review_Book/00_Quick_Reference/Reference/pages_005-007.md",
+      "title": "考前精华速查总表",
+      "kind": "review_notes",
+      "role": "Reference",
+      "source_id": "07ceada48691fe9e5f1346b4eed5528d5cf2519c58a6fd5745b9346385b23689",
+      "source_name": "HITSZ线性代数复习全书修復版.pdf",
+      "source_pages": [
+        5,
+        7
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "01_determinants",
+        "02_matrices",
+        "03_analytic_geometry",
+        "04_vector_spaces",
+        "05_linear_systems",
+        "06_eigenvalues",
+        "08_quadratic_forms"
+      ],
+      "keywords": [
+        "行列式",
+        "余子式",
+        "范德蒙德",
+        "矩阵",
+        "伴随",
+        "分块",
+        "秩",
+        "逆矩阵",
+        "向量积",
+        "数量积",
+        "混合积",
+        "平面",
+        "直线",
+        "夹角",
+        "距离",
+        "曲面",
+        "线性相关",
+        "线性无关",
+        "向量组",
+        "基",
+        "施密特",
+        "线性方程组",
+        "基础解系",
+        "通解"
+      ],
+      "preview": "HITSZ 线性代数复习全书（第 1–8 章，不含第 7 章） 考前精华速查总表 考前精华速查总表 考前速记：本表浓缩第 1–6、8 章（不含第 7 章）全部最核心公式、高频二级结论与等价命题链，建议考前 30 分钟逐行过 一遍。 一、全书核心：方阵 A （ n 阶）可逆的等价命题链 【核心公式】 下列各命题全部等价（记 A 为 n 阶方阵）： 1. A 可逆（非奇异），即存在 A−1 使 AA −1 = E ； 2. det(A) =",
+      "characters": 4762,
+      "sha256": "a6c60c71e5d16da36f6b5d153b749e945284a2efd4f67d7d6cc60ae240c157df",
+      "group": "book_quick",
+      "version": "provided_primary",
+      "paired_paths": [],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Course/Linear_Algebra/Review_Book/01_determinants/Reference/pages_008-010.md",
+      "title": "第 1 章 n 阶行列式",
+      "kind": "review_notes",
+      "role": "Reference",
+      "source_id": "07ceada48691fe9e5f1346b4eed5528d5cf2519c58a6fd5745b9346385b23689",
+      "source_name": "HITSZ线性代数复习全书修復版.pdf",
+      "source_pages": [
+        8,
+        10
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "01_determinants"
+      ],
+      "keywords": [
+        "行列式",
+        "余子式",
+        "展开",
+        "范德蒙德",
+        "矩阵",
+        "伴随",
+        "分块",
+        "秩",
+        "初等变换",
+        "逆矩阵",
+        "线性相关",
+        "向量组",
+        "基",
+        "线性方程组",
+        "特征值",
+        "正交"
+      ],
+      "preview": "HITSZ 线性代数复习全书（第 1–8 章，不含第 7 章） 第 1 章 n 阶行列式 第 1 章 n 阶行列式 本章导学：行列式是哈工大（深圳）《线性代数与空间解析几何》期中、期末的必考基础工具，常在填空题与选择题中直接考 查展开技巧、特殊结构（范德蒙德、行和相等、三对角递推）、分块行列式与降阶公式，也与第 2 章伴随矩阵/逆矩阵、第 4 章相关性及第 6 章特征值紧密联动。复习重点是**“牢记性质防符号错误、熟背公式识别题型、掌握",
+      "characters": 6215,
+      "sha256": "dba69d3fa8c671349596bd4122dbed690fa4f6d6635370fa15a6a50ae3f4860b",
+      "group": "book_01_determinants",
+      "version": "provided_primary",
+      "paired_paths": [
+        "Practice/Linear_Algebra/Review_Book_Exercises/01_determinants/Questions_and_Solutions/pages_011-015.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/01_determinants/Questions_and_Solutions/pages_016-020.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Course/Linear_Algebra/Review_Book/02_matrices/Reference/pages_021-024.md",
+      "title": "第 2 章 矩阵",
+      "kind": "review_notes",
+      "role": "Reference",
+      "source_id": "07ceada48691fe9e5f1346b4eed5528d5cf2519c58a6fd5745b9346385b23689",
+      "source_name": "HITSZ线性代数复习全书修復版.pdf",
+      "source_pages": [
+        21,
+        24
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "02_matrices"
+      ],
+      "keywords": [
+        "行列式",
+        "展开",
+        "矩阵",
+        "伴随",
+        "分块",
+        "秩",
+        "逆矩阵",
+        "向量组",
+        "基",
+        "矩阵方程",
+        "特征值",
+        "相似",
+        "对角化",
+        "正交",
+        "标准形"
+      ],
+      "preview": "HITSZ 线性代数复习全书（第 1–8 章，不含第 7 章） 第 2 章 矩阵 第 2 章 矩阵 本章导学：矩阵是整个线性代数承前启后的核心工具，也是哈工大（深圳）期中考试绝对主力与期末基础支撑。考查重点集 中在特殊矩阵辨析、初等矩阵“左乘行右乘列”、方阵高次幂、配凑求逆与“ E 的反代”、伴随矩阵全套公式、分块矩阵与 Schur 补/降阶公式、Sylvester 秩不等式“夹逼思想”以及本部高频的矩阵实际应用建模。（统计：从原始 1",
+      "characters": 7322,
+      "sha256": "6a55e0c2a14d6d54f105508969911e0e06ea0235a27955c389cfbaa9183560a5",
+      "group": "book_02_matrices",
+      "version": "provided_primary",
+      "paired_paths": [
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_027-031.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_032-036.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_037-041.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_042-046.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_047-050.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Course/Linear_Algebra/Review_Book/02_matrices/Reference/pages_025-026.md",
+      "title": "第 2 章 矩阵",
+      "kind": "review_notes",
+      "role": "Reference",
+      "source_id": "07ceada48691fe9e5f1346b4eed5528d5cf2519c58a6fd5745b9346385b23689",
+      "source_name": "HITSZ线性代数复习全书修復版.pdf",
+      "source_pages": [
+        25,
+        26
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "02_matrices"
+      ],
+      "keywords": [
+        "行列式",
+        "余子式",
+        "展开",
+        "矩阵",
+        "分块",
+        "秩",
+        "初等变换",
+        "逆矩阵",
+        "线性相关",
+        "向量组",
+        "特征值"
+      ],
+      "preview": "HITSZ 线性代数复习全书（第 1–8 章，不含第 7 章） 第 2 章 矩阵 A B 若 A 可逆（ m 阶），记 Σ = D −CA −1 B ，则 = ∣A∣∣D −CA −1 B∣ ；整体可逆 ⟺Σ 可逆。 C D A B 若 B 可逆（ n 阶， C 为 m 阶， A 为 n × m ， D 为 m × n ，22-深圳期末 三.1 ），则 = (−1) mn ∣B∣∣C − DB −1 A∣ ； C D 整体可逆 ⟺C −",
+      "characters": 4570,
+      "sha256": "364dc14c26c3d175a0dd104236f3de47479648efcd3f66caaf7be22bd0c3df1b",
+      "group": "book_02_matrices",
+      "version": "provided_primary",
+      "paired_paths": [
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_027-031.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_032-036.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_037-041.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_042-046.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/02_matrices/Questions_and_Solutions/pages_047-050.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Course/Linear_Algebra/Review_Book/03_analytic_geometry/Reference/pages_051-053.md",
+      "title": "第 3 章 几何向量与空间解析几何",
+      "kind": "review_notes",
+      "role": "Reference",
+      "source_id": "07ceada48691fe9e5f1346b4eed5528d5cf2519c58a6fd5745b9346385b23689",
+      "source_name": "HITSZ线性代数复习全书修復版.pdf",
+      "source_pages": [
+        51,
+        53
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "03_analytic_geometry"
+      ],
+      "keywords": [
+        "行列式",
+        "向量积",
+        "数量积",
+        "混合积",
+        "平面",
+        "直线",
+        "夹角",
+        "距离",
+        "曲面",
+        "正交"
+      ],
+      "preview": "HITSZ 线性代数复习全书（第 1–8 章，不含第 7 章） 第 3 章 几何向量与空间解析几何 第 3 章 几何向量与空间解析几何 本章导学：在哈工大（深圳/本部）期中考试中，本章是核心拉分模块（常见填空 + 选择 + 1 道计算大题，分值占比高）；在 期末考试中常以 1–2 道填空/选择及 1 道跨章或综合计算题出现。复习重点是熟练运用三种乘积处理几何关系、掌握平面与直 线的多种方程互化、吃透异面直线距离/投影/平面束四大高频大题",
+      "characters": 5583,
+      "sha256": "c529a33ac2300db61df5aa1c4c61dbc8d6cc450b206fdec6eb2ca242cbd36bc6",
+      "group": "book_03_analytic_geometry",
+      "version": "provided_primary",
+      "paired_paths": [
+        "Practice/Linear_Algebra/Review_Book_Exercises/03_analytic_geometry/Questions_and_Solutions/pages_054-058.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/03_analytic_geometry/Questions_and_Solutions/pages_059-062.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/03_analytic_geometry/Questions_and_Solutions/pages_063-064.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Course/Linear_Algebra/Review_Book/04_vector_spaces/Reference/pages_065-068.md",
+      "title": "第 4 章 n 维向量与欧氏空间",
+      "kind": "review_notes",
+      "role": "Reference",
+      "source_id": "07ceada48691fe9e5f1346b4eed5528d5cf2519c58a6fd5745b9346385b23689",
+      "source_name": "HITSZ线性代数复习全书修復版.pdf",
+      "source_pages": [
+        65,
+        68
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "04_vector_spaces"
+      ],
+      "keywords": [
+        "行列式",
+        "矩阵",
+        "分块",
+        "秩",
+        "平面",
+        "直线",
+        "夹角",
+        "线性相关",
+        "线性无关",
+        "向量组",
+        "欧氏空间",
+        "基",
+        "施密特",
+        "线性方程组",
+        "特征值",
+        "特征向量",
+        "对角化",
+        "正交",
+        "二次型",
+        "正定"
+      ],
+      "preview": "HITSZ 线性代数复习全书（第 1–8 章，不含第 7 章） 第 4 章 n 维向量与欧氏空间 第 4 章 n 维向量与欧氏空间 本章导学：本章是期中与期末的绝对核心枢纽，向上承接行列式与矩阵秩，向下直接支撑线性方程组解的结构、特征值特征 向量及实二次型正交对角化。哈工大（深圳）与本部卷高频考查：概念辨析多选（矩阵等价 vs 向量组等价、线性相关/表示 陷阱）、含参向量组秩与极大无关组、Rn 子空间判定与基变换过渡矩阵、施密特正交化（",
+      "characters": 8107,
+      "sha256": "6950862611ad0d4cd9a922dd66c6e838d35470aa8ca4e1897fc12a3f35a4d98e",
+      "group": "book_04_vector_spaces",
+      "version": "provided_primary",
+      "paired_paths": [
+        "Practice/Linear_Algebra/Review_Book_Exercises/04_vector_spaces/Questions_and_Solutions/pages_069-072.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/04_vector_spaces/Questions_and_Solutions/pages_073-076.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/04_vector_spaces/Questions_and_Solutions/pages_077-080.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/04_vector_spaces/Questions_and_Solutions/pages_081-082.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Course/Linear_Algebra/Review_Book/05_linear_systems/Reference/pages_083-086.md",
+      "title": "第 5 章 线性方程组",
+      "kind": "review_notes",
+      "role": "Reference",
+      "source_id": "07ceada48691fe9e5f1346b4eed5528d5cf2519c58a6fd5745b9346385b23689",
+      "source_name": "HITSZ线性代数复习全书修復版.pdf",
+      "source_pages": [
+        83,
+        86
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "05_linear_systems"
+      ],
+      "keywords": [
+        "行列式",
+        "矩阵",
+        "秩",
+        "平面",
+        "直线",
+        "线性相关",
+        "线性无关",
+        "向量组",
+        "基",
+        "线性方程组",
+        "基础解系",
+        "通解",
+        "同解",
+        "矩阵方程",
+        "特征值",
+        "特征向量",
+        "二次型",
+        "标准形"
+      ],
+      "preview": "HITSZ 线性代数复习全书（第 1–8 章，不含第 7 章） 第 5 章 线性方程组 第 5 章 线性方程组 本章导学：线性方程组是贯穿《线性代数与空间解析几何》前半册的核心枢纽，上承行列式、矩阵运算、空间平面直线与向 量组相关性，下启特征值、特征向量与二次型。哈工大（深圳）及本部期中、期末考试均将其列为必考重点，常以选择/填空 考查解的判定与解空间维数，以计算大题考查含参讨论、通解求解、公共解/同解、矩阵方程及三平面位置关系，偶尔出",
+      "characters": 6733,
+      "sha256": "57c3ae50f4f699996b4b7ab43c81392908a7da39d365ae02ce14d6354f4b218d",
+      "group": "book_05_linear_systems",
+      "version": "provided_primary",
+      "paired_paths": [
+        "Practice/Linear_Algebra/Review_Book_Exercises/05_linear_systems/Questions_and_Solutions/pages_086-090.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/05_linear_systems/Questions_and_Solutions/pages_091-095.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/05_linear_systems/Questions_and_Solutions/pages_096-100.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Course/Linear_Algebra/Review_Book/06_eigenvalues/Reference/pages_101-102.md",
+      "title": "第 6 章 特征值、特征向量及相似矩阵",
+      "kind": "review_notes",
+      "role": "Reference",
+      "source_id": "07ceada48691fe9e5f1346b4eed5528d5cf2519c58a6fd5745b9346385b23689",
+      "source_name": "HITSZ线性代数复习全书修復版.pdf",
+      "source_pages": [
+        101,
+        102
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "06_eigenvalues"
+      ],
+      "keywords": [
+        "行列式",
+        "矩阵",
+        "伴随",
+        "秩",
+        "逆矩阵",
+        "平面",
+        "线性无关",
+        "向量组",
+        "基",
+        "施密特",
+        "线性方程组",
+        "基础解系",
+        "特征值",
+        "特征向量",
+        "相似",
+        "对角化",
+        "正交",
+        "二次型",
+        "标准形"
+      ],
+      "preview": "HITSZ 线性代数复习全书（第 1–8 章，不含第 7 章） 第 6 章 特征值、特征向量及相似矩阵 第 6 章 特征值、特征向量及相似矩阵 本章导学：特征值、特征向量与实对称矩阵正交相似对角化是哈工大期末考试的核心大题与压轴题来源，也是第 8 章化二次 型为标准形的直接基石。本章重点掌握特征值性质秒杀、可相似对角化充要条件、反求矩阵与高次幂，以及实对称矩阵的正 交对角化。（统计：从原始 42 题中去重精选 29 题） 6.1 核心知",
+      "characters": 3742,
+      "sha256": "fa58f6444f24d110115f002ca2fce84b9c46ed3b1da67bb1d1ef8b7f48a420b1",
+      "group": "book_06_eigenvalues",
+      "version": "provided_primary",
+      "paired_paths": [
+        "Practice/Linear_Algebra/Review_Book_Exercises/06_eigenvalues/Questions_and_Solutions/pages_103-107.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/06_eigenvalues/Questions_and_Solutions/pages_108-111.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/06_eigenvalues/Questions_and_Solutions/pages_112-114.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Course/Linear_Algebra/Review_Book/08_quadratic_forms/Reference/pages_115-116.md",
+      "title": "第 8 章 二次型与二次曲面",
+      "kind": "review_notes",
+      "role": "Reference",
+      "source_id": "07ceada48691fe9e5f1346b4eed5528d5cf2519c58a6fd5745b9346385b23689",
+      "source_name": "HITSZ线性代数复习全书修復版.pdf",
+      "source_pages": [
+        115,
+        116
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "08_quadratic_forms"
+      ],
+      "keywords": [
+        "矩阵",
+        "秩",
+        "曲面",
+        "线性无关",
+        "向量组",
+        "基",
+        "施密特",
+        "特征值",
+        "特征向量",
+        "相似",
+        "对角化",
+        "正交",
+        "二次型",
+        "合同",
+        "正定",
+        "惯性",
+        "标准形"
+      ],
+      "preview": "HITSZ 线性代数复习全书（第 1–8 章，不含第 7 章） 第 8 章 二次型与二次曲面 第 8 章 二次型与二次曲面 本章导学：二次型与二次曲面是哈工大期末试卷的压轴综合模块，将第 4 章施密特正交化、第 6 章实对称矩阵正交对角化与 第 3 章空间几何融为一体。重点掌握实对称矩阵合同与惯性定理、正定矩阵判别、正交变换化标准形与二次曲面识别。（统 计：从原始 48 题中去重精选 27 题；注：Gram 矩阵正定性证明已收于第 4 ",
+      "characters": 3948,
+      "sha256": "019a01d0ed9b9b2350f694774f2c07ffba2d9cf35a845d4308cf3d6167a5e43d",
+      "group": "book_08_quadratic_forms",
+      "version": "provided_primary",
+      "paired_paths": [
+        "Practice/Linear_Algebra/Review_Book_Exercises/08_quadratic_forms/Questions_and_Solutions/pages_117-121.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/08_quadratic_forms/Questions_and_Solutions/pages_122-125.md",
+        "Practice/Linear_Algebra/Review_Book_Exercises/08_quadratic_forms/Questions_and_Solutions/pages_126-128.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    }
+  ]
+}

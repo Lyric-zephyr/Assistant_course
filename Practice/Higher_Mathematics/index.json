@@ -1,0 +1,2041 @@
+{
+  "subject": "Higher_Mathematics",
+  "encoding": "UTF-8",
+  "version": 1,
+  "page_numbering": "Original PDF pages, 1-based",
+  "items": [
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2012_Final/Questions/pages_001-002.md",
+      "title": "本部 2012 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1c88748ccdf57c88ef4c0fca16d7ba96656c229af5f5d177eaac5631a257fd1b",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年.pdf",
+      "source_pages": [
+        1,
+        2
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "连续",
+        "渐近线",
+        "导数",
+        "极值",
+        "曲率",
+        "体积",
+        "方程"
+      ],
+      "preview": "2012 年秋季学期期末试题 、 填空题 1. 设曲线 y ：丆@） 经过原点且在原点处与轴相切 ， 其中二阶可导 ， 一 0 无 则此曲线在原点处的曲率儿 ： 2 ， 曲线无 2 + （ 厂 2 ） 2 ： 1 所围平面图形绕轴旋转得到的旋转体的体积等于 3 ． 设可微函数丆 ） 在 00 上有定义 ， 其反函数为 g(x) ， 且满足 t) 山 = 1 3 则 ： 2 3 dx = COS 叾 +COS 无 dx = 2 、 单项选",
+      "characters": 1293,
+      "sha256": "43ea4e581676088b065766e264d1d8ced199bee9b2936222bb884fbea54bc2bd",
+      "group": "Main_Campus/2012_Final",
+      "version": "provided_primary",
+      "year": 2012,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2012_Final/Answers/pages_001-002.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2013_Final/Questions/pages_003-004.md",
+      "title": "本部 2013 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1c88748ccdf57c88ef4c0fca16d7ba96656c229af5f5d177eaac5631a257fd1b",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年.pdf",
+      "source_pages": [
+        3,
+        4
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "渐近线",
+        "导数",
+        "极值",
+        "拐点",
+        "面积",
+        "体积",
+        "方程"
+      ],
+      "preview": "2013 年秋季学期期末试题 、 填空题 dx = +COS 2 + 2 ． 设函数 ） ， “ 2 ' 在点处取得极小值 ， 则一 3 ． 计算极限 lim 讹 + 1 4 ． 设函数满足方程 2 1 2 1 5 ． 设函数 ， = 在区间 [ 0 ， + ） 上有连续的二阶导数 ， 0 ） = b “ > 0 且在 。 处取得极大值 = 0 ， 则积分气 = 、 单项选择题 1. 设函数丆 0 ） 连续 ， F （ 是歹 0 ） 的",
+      "characters": 1418,
+      "sha256": "32b3610ab379e62d6f0edee5dd58144ed452bd18efdc517f4d8b3df690f5d0af",
+      "group": "Main_Campus/2013_Final",
+      "version": "provided_primary",
+      "year": 2013,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2013_Final/Answers/pages_003-004.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2014_Final/Questions/pages_005-005.md",
+      "title": "本部 2014 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1c88748ccdf57c88ef4c0fca16d7ba96656c229af5f5d177eaac5631a257fd1b",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年.pdf",
+      "source_pages": [
+        5,
+        5
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "渐近线",
+        "导数",
+        "微分",
+        "定积分",
+        "不定积分",
+        "面积",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "2014 年秋季学期期末试题 、 填空题 l. 设函数丆 ） 在 （ 0 ， + ） 上连续可微且有反函数 g(x ） ． 已知 1 ） ： 3 3 ） = 13 ， （ 1 ） = 2 ， 1 ， 那么 g 气 3 ） = 尸 （ 3 ） = 3 2 ， 函数丆 0 ） = 2 “ sin 一的渐近线是 3 ． 设函数丆 0 ） 的二阶导函数连续 ， 且到 = 3 ， 定积分 [f(x)+f\"(x)]sin 删 = 5 ， 则 丆 （",
+      "characters": 1019,
+      "sha256": "9862beaac39ae62a8f81010a4255d057a955b3a50a27fb6d76ad8cff36f3f6cc",
+      "group": "Main_Campus/2014_Final",
+      "version": "provided_primary",
+      "year": 2014,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2014_Final/Answers/pages_005-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2015_Final/Questions/pages_006-006.md",
+      "title": "本部 2015 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1c88748ccdf57c88ef4c0fca16d7ba96656c229af5f5d177eaac5631a257fd1b",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年.pdf",
+      "source_pages": [
+        6,
+        6
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "连续",
+        "导数",
+        "极值",
+        "曲率",
+        "面积",
+        "体积",
+        "方程"
+      ],
+      "preview": "2015 年秋季学期期末试题 、 填空题 SI 月 +(2cos limf(x) ， 则 lim 丆 0 ） = 1. 设函数歹 0 ） = 2ex- 盞乛 0 2 ． xarctan d = 3 ． 已知函数八有任意阶导数 ， 当 0 时 ， 函数刁 = 4 ， Sln 5 ． 若为可导的偶函数 ， 且尸 （ 1 ） = 2 016 ， 则尸 （ 一 1 ） = 6 ， 曲线与轴轴和直线 “ 1 所围图形的面积 D = ln(ex-l",
+      "characters": 899,
+      "sha256": "202ad41e93b80e3c74a62d60789008d5ca704a4936cda444d6cb742ff1f7f2b8",
+      "group": "Main_Campus/2015_Final",
+      "version": "provided_primary",
+      "year": 2015,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2015_Final/Answers/pages_007-008.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2016_Final/Questions/pages_007-007.md",
+      "title": "本部 2016 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1c88748ccdf57c88ef4c0fca16d7ba96656c229af5f5d177eaac5631a257fd1b",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年.pdf",
+      "source_pages": [
+        7,
+        7
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "微分",
+        "曲率",
+        "体积",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "2016 年秋季学期期末试题 、 填空题 COS tdt 9 2 ， tan d 3 ， 当 。 0 时 ， 函数歹 ） = （ 3a 丆 0 ） 在 “ 0 处可导 ， 则 。 = 一 2 ） + sm 1 ； 当 0 时 ， 函数歹 0 ） ： e 一 1 ） ， 且函数 aX 4 ， 2 +sin dX = 〈 2 017 ） 5 ． 设 = 0 + 1 ） e \" ， 则 （ 0 ） = 6 ． 曲线 y=2x+ln 无在 “ ",
+      "characters": 1060,
+      "sha256": "eff270488a89b66cff61eed20a7ef7bcceadbef6515e8f78dd904a880482e4e4",
+      "group": "Main_Campus/2016_Final",
+      "version": "provided_primary",
+      "year": 2016,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2016_Final/Answers/pages_009-010.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2017_Final/Questions/pages_008-008.md",
+      "title": "本部 2017 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1c88748ccdf57c88ef4c0fca16d7ba96656c229af5f5d177eaac5631a257fd1b",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年.pdf",
+      "source_pages": [
+        8,
+        8
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "无穷小",
+        "渐近线",
+        "导数",
+        "体积",
+        "方程"
+      ],
+      "preview": "2017 年秋季学期期末试题 、 填空题 （ e 区一 1 “ ） 1n0 “ ） 〈 cos 无一 1 ） 黑一 0 2 ， 设函数丆 =丆@） 满足 = 1 Ax+o(Ax) 则 Jf(x) dx 2 3 ． 已知函数 ） ， ： ln(x + ， / ） ， 则 dy 丨 “ 0 1 （ 1 2 ） （ 1 + ） 5 ． 设 “ > 0 ： ， 0 ） 满足 2 一 + y2 = ， 则 y(x) 的最大值为 1 6 · lim",
+      "characters": 1133,
+      "sha256": "2eef60d13e94078a65b37e772ea1670d1560e9917f8bb6f7d3d459e1e2dc9ff6",
+      "group": "Main_Campus/2017_Final",
+      "version": "provided_primary",
+      "year": 2017,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2017_Final/Answers/pages_011-012.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2018_Final/Questions/pages_009-009.md",
+      "title": "本部 2018 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1c88748ccdf57c88ef4c0fca16d7ba96656c229af5f5d177eaac5631a257fd1b",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年.pdf",
+      "source_pages": [
+        9,
+        9
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "渐近线",
+        "导数",
+        "微分",
+        "曲率",
+        "弧长",
+        "面积",
+        "体积",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "、 填空题 1 COS 1. 设 / 0 ） = 2 ． 设尸 （ 1 ） = 1 ， 则 lim 2018 年秋季学期期末试题 笋 0 ' 其导函数在 = 0 处连续 ， 则入的取值范围是 1 + 1-2sin x+2sin 3 ． 当乛 + 时曲线 ， =xarctan 的斜渐近线方程是 4 ． 设歹 0 ） 在 [ a ， + ） 上存在二阶导数 ， 且 lim 歹 0 ） = b ， lim 厂 0 ） = 0 ， 其中 a ，",
+      "characters": 1057,
+      "sha256": "543bf228e7c3508d54be03848861f6145fc4db9ad6aacc04076c1f2710afadc9",
+      "group": "Main_Campus/2018_Final",
+      "version": "provided_primary",
+      "year": 2018,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2018_Final/Answers/pages_013-015.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2019_Final/Questions/pages_010-011.md",
+      "title": "本部 2019 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1c88748ccdf57c88ef4c0fca16d7ba96656c229af5f5d177eaac5631a257fd1b",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年.pdf",
+      "source_pages": [
+        10,
+        11
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "导数",
+        "微分",
+        "曲率",
+        "体积",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "2019 年秋季学期期末试题 填空题 1 2 S1n Sln 1. 计算 lim n 乛 + 讹 + 1 2 ． 曲线 ： ln 在点 1 2 Sln 1 处曲率半径最小 ． 3 ， 设 ， ） = sin 2 ， 则 ） ， （ 0 ） = 01) 4 ． 已知函数 y=ln tan ， 则 dy = 5 ， 计算 J dx = 〈 1 +e-x) 2 7 ． 若函数歹 0 ） = 在 “ 0 处连续 ， 则 “ & 微分方程一 + ",
+      "characters": 1139,
+      "sha256": "bca74365bb3e30ba9f315b9ca161991779350de31b03895cc62da34fd446c14d",
+      "group": "Main_Campus/2019_Final",
+      "version": "provided_primary",
+      "year": 2019,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2019_Final/Answers/pages_016-018.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2020_Final/Questions/pages_012-013.md",
+      "title": "本部 2020 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1c88748ccdf57c88ef4c0fca16d7ba96656c229af5f5d177eaac5631a257fd1b",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年.pdf",
+      "source_pages": [
+        12,
+        13
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "间断",
+        "无穷小",
+        "渐近线",
+        "微分",
+        "曲率",
+        "拐点",
+        "反常积分",
+        "面积",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "2020 年秋季学期期末试题 、 填空题 1. 曲线厂 e @> 0 ） 的拐点横坐标无 = 4n 4 2 ． 计算 lim n 乛 + 1 + 2 3 ． 曲线厂 arctan （ 1 “ 2 ） 的渐近线方程为 4 · 已知曲线 L 在点 （ 0 ， 1) 处的曲率圆为丆 ， 其曲率中心坐标为 〈 1 ， 0 ） ， 则 L 在点 （ 0 ， 1 ） 处 的曲率为 1 2 + tan 5 计算 、 单项选择题 1. 设函数丆 0 ）",
+      "characters": 1374,
+      "sha256": "1833c3cd16166b2921ca177388d1d3a78d267509094ceb424c209de04c2d027f",
+      "group": "Main_Campus/2020_Final",
+      "version": "provided_primary",
+      "year": 2020,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2020_Final/Answers/pages_019-020.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2021_Final/Questions/pages_014-015.md",
+      "title": "本部 2021 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1c88748ccdf57c88ef4c0fca16d7ba96656c229af5f5d177eaac5631a257fd1b",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年.pdf",
+      "source_pages": [
+        14,
+        15
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "连续",
+        "渐近线",
+        "导数",
+        "微分",
+        "曲率",
+        "拐点",
+        "面积",
+        "体积",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "2021 年秋季学期期末试题 、 单项选择题 1. 曲线 ， ： 〈 “ 3 ） e 渐近线的条数为 （ ） ， （ A ） 0 （ C ） 2 (D) 3 2 ， 设歹 0 ） 二阶可导 ， 且 0 ） = 0 ， 厂 0 ） < 0 〈 0 < 无 < 1 ） ， 则 （ (B) 尸 （ A ） 尸 sin 亨气 3 ， 设丆气在 “ 0 的某个邻域内连续 ， 且尸 （ 0 ） = 0 ， lim 一 5 ， 则下面结论 tan 攴",
+      "characters": 1589,
+      "sha256": "73a0499c48e87e8550c28479eb5966534b41e8d0ef6011df80ac57dd04304edb",
+      "group": "Main_Campus/2021_Final",
+      "version": "provided_primary",
+      "year": 2021,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2021_Final/Answers/pages_021-022.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2023_Final/Questions/pages_001-002.md",
+      "title": "本部 2023 年秋季微积分系列期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "4ab78a6ed504b5fd0f251c5bfad4b9c82c4b51866c8437767bcbb23b0909a100",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考22-23年.pdf",
+      "source_pages": [
+        1,
+        2
+      ],
+      "methods": [
+        "manual_visual_transcription"
+      ],
+      "quality": "text_reviewed",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1"
+      ],
+      "keywords": [
+        "连续",
+        "无穷小",
+        "渐近线",
+        "拐点",
+        "弧长",
+        "面积",
+        "体积"
+      ],
+      "preview": "2023 年秋季微积分系列期末，第 1–15 题；第 11 题包含数学分析及微积分 A/B/C/D/F 全部分支。",
+      "characters": 2723,
+      "sha256": "52d4679b6857c94d3da127cf22ebb40223f04ff91a3d9827a27181027dd8250e",
+      "group": "Main_Campus/2023_Final",
+      "version": "provided_primary",
+      "year": 2023,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2023_Final/Generated_Answers/solutions.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2022_Final/Questions/pages_003-007.md",
+      "title": "本部 2022 年秋季微积分系列期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "4ab78a6ed504b5fd0f251c5bfad4b9c82c4b51866c8437767bcbb23b0909a100",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考22-23年.pdf",
+      "source_pages": [
+        3,
+        7
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "间断",
+        "导数",
+        "微分",
+        "曲率",
+        "定积分",
+        "反常积分",
+        "面积",
+        "体积",
+        "微分方程",
+        "方程",
+        "收敛"
+      ],
+      "preview": "22 秋 〈 工科 ） 数学分析 (1) 期末试题 选择题 （ 每小题 2 分 ， 共 10 分 ） 1 1. 设八 ： arctan （ A = 0 与 = 1 都是 / 的第一类间断点 ； （ B ： 0 与 ： 1 都是的第二类间断点 ： （ c = 0 是/@） 的第一类间断点 ， = 1 都是歹@） 的第二类间断点 ； （ D ： 0 是/@） 的第二类间断点 ， ： 1 都是八的第一类间断占 2 ， 设/@： 1 + （ 0",
+      "characters": 2328,
+      "sha256": "57e956b1a94580e00276fa2a8211899071cc2300e5c6171b42d4ba615e00f27d",
+      "group": "Main_Campus/2022_Final",
+      "version": "provided_primary",
+      "year": 2022,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2022_Final/Generated_Answers/solutions.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2012_Final/Answers/pages_001-002.md",
+      "title": "本部 2012 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ca54b994963b80193876fefd023bc9962666d5df9aa3212b9b53e25d76e68395",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年（答案）.pdf",
+      "source_pages": [
+        1,
+        2
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "06_series"
+      ],
+      "keywords": [
+        "连续",
+        "渐近线",
+        "罗尔",
+        "方程"
+      ],
+      "preview": "2012 年秋季学期期末试题参考答案 填空题 1 ， 2 2 ． 4 2 3 一在一 1 4 ， 8 、 单项选择题 1. D 2 ， D 3 ， C 4 ． A 5 ． D 解 = 1 是垂直渐近线 ， 又 5 ， 8 arctan lim = lim 黑乛飞乛一 1 xarctan lim = lim x 乛 + 的一 1 xarctan lim 烈刁 = li m 故 “ ± 一是水平渐近线 ． 四 、 解 五 、 证明设 无 a",
+      "characters": 1004,
+      "sha256": "d28390db6d4989c0e5c64be014ece9debf4446685877e42ebbdc9f4a416b5b52",
+      "group": "Main_Campus/2012_Final",
+      "version": "provided_primary",
+      "year": 2012,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2012_Final/Questions/pages_001-002.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2013_Final/Answers/pages_003-004.md",
+      "title": "本部 2013 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ca54b994963b80193876fefd023bc9962666d5df9aa3212b9b53e25d76e68395",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年（答案）.pdf",
+      "source_pages": [
+        3,
+        4
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "渐近线",
+        "拐点",
+        "面积",
+        "体积",
+        "方程"
+      ],
+      "preview": "2013 年秋季学期期末试题参考答案 填空题 2 ， 1 2 2 3 ． 4 ． 2 一 2e 2 ln 2 3 、 单项选择题 I. A 2 ． B 3 ． C 4 ， B 5 ． C 解 l. 由 lim —+ln(e-x+l) x—•O ] = lim = lim 故 ） ' ： 0 为水平渐近线 ． 由于 02 = lim b2 = lim 故 ， = “ 为斜渐近线 ． = ， 可得 “ 0 为垂直渐近线 ． 山于 1 ln(",
+      "characters": 1416,
+      "sha256": "3ec0a63a3ecf931c095e31c3531afdaabe1888be47790c327b760d261681dc9b",
+      "group": "Main_Campus/2013_Final",
+      "version": "provided_primary",
+      "year": 2013,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2013_Final/Questions/pages_003-004.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2014_Final/Answers/pages_005-006.md",
+      "title": "本部 2014 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ca54b994963b80193876fefd023bc9962666d5df9aa3212b9b53e25d76e68395",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年（答案）.pdf",
+      "source_pages": [
+        5,
+        6
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1"
+      ],
+      "keywords": [
+        "连续",
+        "无穷小",
+        "罗尔"
+      ],
+      "preview": "2014 年秋季学期期末试题参考答案 填空题 1 2 ． y = 2 无 2 5 ， 1 + 尹 ： C （ 1 + ） 解法 1 lim x 乛 0 3 3 3 ． 2 4 ， 4 1 12 ， 4 =lim 3 x 乛 0 1 2 =lim 1 =lim 冖 0 2 > 1 3 1 12 ， 3 或 4 4 x>l. 1 2 1 + 1 +Sin l+sin 3 x—sm 1 + 1 +sin 3 l+sin 3 1 —COS 2 ",
+      "characters": 1414,
+      "sha256": "53cc0b1889f98cd410648fa10800441a8ac00db82fccef15ce2f9b9fee87431a",
+      "group": "Main_Campus/2014_Final",
+      "version": "provided_primary",
+      "year": 2014,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2014_Final/Questions/pages_005-005.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2015_Final/Answers/pages_007-008.md",
+      "title": "本部 2015 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ca54b994963b80193876fefd023bc9962666d5df9aa3212b9b53e25d76e68395",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年（答案）.pdf",
+      "source_pages": [
+        7,
+        8
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "02_diff1"
+      ],
+      "keywords": [
+        "曲率"
+      ],
+      "preview": "2015 年秋季学期期末试题参考答案 、 填空题 l. 2e—sin 1 —2cos 1 2 1 1 2 ． —arc ta n +—arc tan 无 - —+C 3 ， 4 ． 1 2 2 3 ln （ e ' 一 1 一 （ ex— 1 ） sin 叾 lim = lim ln Sin 2 = lim = lim 乛 0 · e 一 1 一多乛 0 · 一 1 dy sin t d ， dx l—cos t d 无 2 2 （ 1",
+      "characters": 1199,
+      "sha256": "73d8bcf057c589e11491d48fd636ebbccab1edf0c1ae380919ee36c198fcdd54",
+      "group": "Main_Campus/2015_Final",
+      "version": "provided_primary",
+      "year": 2015,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2015_Final/Questions/pages_006-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2016_Final/Answers/pages_009-010.md",
+      "title": "本部 2016 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ca54b994963b80193876fefd023bc9962666d5df9aa3212b9b53e25d76e68395",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年（答案）.pdf",
+      "source_pages": [
+        9,
+        10
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "方程"
+      ],
+      "preview": "2016 年秋季学期期末试题参考答案 3 ． 2 1 、 填空题 1 2 ， xtan 无 + ln 6 8 2 & 3e 一 3 2 COS 1 4 ． 3 5 ． 2 016 6 ， 10 、 / ' 7 7 ， ln （ 1 + 寸 ） 2 一引 n + e 解 lim 冖 0 2 （ e ' 一 1 ） + e = lim 乛 0 3 x—sm =lim 3 2 +lime 6 解歹 0 ） dx = —ln 2 ． xe d.",
+      "characters": 1521,
+      "sha256": "d978ec8ff0a7313cc3c0fa1e4bef04238cc3e6887d00d27e1746ba6d33d4ee4f",
+      "group": "Main_Campus/2016_Final",
+      "version": "provided_primary",
+      "year": 2016,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2016_Final/Questions/pages_007-007.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2017_Final/Answers/pages_011-012.md",
+      "title": "本部 2017 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ca54b994963b80193876fefd023bc9962666d5df9aa3212b9b53e25d76e68395",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年（答案）.pdf",
+      "source_pages": [
+        11,
+        12
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "体积",
+        "方程"
+      ],
+      "preview": "、 填空题 I. 1 2 ， xarcsin + 、 / ' i 二 0 ． + C 产 + C2 3 ． dx 4 ， 5 ． 4 3 COS （ Sin 无 ） —COS COS( Sin ） —COS 2017 年秋季学期期末试题参考答案 e 一 l. 3 一 （ e2 + 1 ） 0 4 4 题精解视频 解 lim 乛 0 2 =lim 4 攴一 · 0 Sln 无 + 无 Sln 无一无 Sln = lim x 乛 0 = l",
+      "characters": 1265,
+      "sha256": "e70d1e0f33698aada5563a34beff708fbd5b3b1a7a9b34ad857d67bd639fec38",
+      "group": "Main_Campus/2017_Final",
+      "version": "provided_primary",
+      "year": 2017,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2017_Final/Questions/pages_008-008.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2018_Final/Answers/pages_013-015.md",
+      "title": "本部 2018 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ca54b994963b80193876fefd023bc9962666d5df9aa3212b9b53e25d76e68395",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年（答案）.pdf",
+      "source_pages": [
+        13,
+        15
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "中值定理",
+        "面积",
+        "方程"
+      ],
+      "preview": "6 lim x—•Osin x—sin( Sin 无 ） 解 代人点 （ 1 ， 1 ） 得 整理得 2018 年秋季学期期末试题参考答案 四 、 解 、 填空题 一一无一 1 4 ， 0 5 ， 一 1 2 & y=-ln(x+l) 或 y=-ln 0 + 1 | 或 e ” = “ 1 1 解由乛 0 时 ， sin 一 ～ 一 ， 可知 6 ， Sln xln = lim = 6 li m 飞乛 0 1 乛 0 3 Sln ln ",
+      "characters": 2088,
+      "sha256": "82abb14b3bfc874adad35b5353ea8b6700b4e00f4091ecdd10314972acb89c8e",
+      "group": "Main_Campus/2018_Final",
+      "version": "provided_primary",
+      "year": 2018,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2018_Final/Questions/pages_009-009.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2019_Final/Answers/pages_016-018.md",
+      "title": "本部 2019 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ca54b994963b80193876fefd023bc9962666d5df9aa3212b9b53e25d76e68395",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年（答案）.pdf",
+      "source_pages": [
+        16,
+        18
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1"
+      ],
+      "keywords": [
+        "连续",
+        "泰勒"
+      ],
+      "preview": "2019 年秋季学期期末试题参考答案 dx 5 ． —ln 2 、 填空题 3 ， 1. l—cos 1 2 ， 2 2 dx 4 ， dx dx 1 CSC 2 —dx 或一 COt —+tan = cot dx 0 （ l—cos t) 2 山 dx dx 1 t —CSC 在 （ 1 —cos 0 1 C SC 2 4a 山 ， 则 解设 F 0 ） = t) 山 山 < 0 ， F(b)=J t) 山 > 0 ， 以的 = 1 ",
+      "characters": 1590,
+      "sha256": "bfecee01d40ca3d0c8da63bb0763ee9bf05f6976d7c7ca5b89831d16ed45a961",
+      "group": "Main_Campus/2019_Final",
+      "version": "provided_primary",
+      "year": 2019,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2019_Final/Questions/pages_010-011.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2020_Final/Answers/pages_019-020.md",
+      "title": "本部 2020 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ca54b994963b80193876fefd023bc9962666d5df9aa3212b9b53e25d76e68395",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年（答案）.pdf",
+      "source_pages": [
+        19,
+        20
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "微分",
+        "极值",
+        "面积",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "0 2020 年秋季学期期末试题参考答案 、 填空题 2 、 单项选择题 4 · 5 ． 4 一翦 2 5 ， A 2J n02 + 1 ） d = ln()2 + 1 ） d02 + 1 ） 4 2 ln d = uln 一 1 = ln 4 一 1 = ln 1 2 l. C 2 ． B 3 ， D 4 ， B 、 计算题 2 ， 解 令 y 此方程为伯努利方程了 + 一了 1 = 之 ， 得一阶线性微分方程 z ' = 一 z 一",
+      "characters": 1291,
+      "sha256": "ebf63a9db6dee7f3384bdbcbf73be18b1bfd650c40c2d8a7584679af5ed4cd47",
+      "group": "Main_Campus/2020_Final",
+      "version": "provided_primary",
+      "year": 2020,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2020_Final/Questions/pages_012-013.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2021_Final/Answers/pages_021-022.md",
+      "title": "本部 2021 年秋季微积分期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ca54b994963b80193876fefd023bc9962666d5df9aa3212b9b53e25d76e68395",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考12-21年（答案）.pdf",
+      "source_pages": [
+        21,
+        22
+      ],
+      "methods": [
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "06_series"
+      ],
+      "keywords": [
+        "连续",
+        "导数",
+        "中值定理",
+        "罗尔",
+        "泰勒",
+        "方程"
+      ],
+      "preview": "2021 年秋季学期期末试题参考答案 、 单项选择题 解由泰勒中值定理 ， 歹 （ 0 ） ： 丆 歹 （ 1 ） = 歹 故 歹 （ 0 ） 1 ） = 4 ， B 1 2 解由歹 （ ， ） d ， ： 0 和厂 （ ， ） 0 知烈 ， ） 在 [ 0 ， 1 ] 上不能同号 ， 故根据连续函数的零点 定理可知歹 ） 在 [ 0 ， 1 ] 上存在一个零点 ， 若歹 ） 在 [ 0 ， 1 ] 上只有唯一的零点 ， 不妨设当 0 ",
+      "characters": 1677,
+      "sha256": "ade23eedf7538d8b4bca14dc72919ef9d8b0f71afa11dd07026475a6f059f61c",
+      "group": "Main_Campus/2021_Final",
+      "version": "provided_primary",
+      "year": 2021,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2021_Final/Questions/pages_014-015.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2024_Final/Answers/pages_001-002.md",
+      "title": "深圳 2024 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "399e1f556d48d4749af3dd5aab6bc7b4ab44db154822c915ac807f976df53739",
+      "source_name": "微积分A期末真题合集/深圳/2024高数答案.pdf",
+      "source_pages": [
+        1,
+        2
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "无穷小",
+        "中值定理",
+        "洛必达",
+        "泰勒",
+        "拐点",
+        "分部积分",
+        "弧长",
+        "方程",
+        "收敛"
+      ],
+      "preview": "高数期末考答案 author: 潜伏 thanks to:学术讨论群全体,24 小登对答案群全体 答案速查 A B C C A −2 𝑦= 𝑥+ 1 4048 0 0 一. 单选题 1 A 对于A 选项求求左右极限即可,都是0,其他选项左右极限均为相反数 2 B 𝑏𝑛,说明𝑐𝑛单减,所以𝑎𝑛单减,0 ≤𝑎𝑛≤𝑎1,所以𝑎𝑛收敛 定理:单调有界数列必收敛 3 C 简单的代换,不做赘述 4 C 𝑦″ = 𝑓(𝑦, 𝑦′) ,直接代换即可.而",
+      "characters": 2408,
+      "sha256": "cfea28839b0b5bfc198473b06a9b309969a37e5c55649d7165ad9db06a0fc513",
+      "group": "Shenzhen/2024_Final",
+      "version": "provided_primary",
+      "year": 2024,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2024_Final/Questions/pages_001-002.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2018_Final/Questions/pages_001-005.md",
+      "title": "深圳 2018 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "2020a70433b59ff35063153a30b107643360e803752febc39c3b25696ff380fd",
+      "source_name": "微积分A期末真题合集/深圳/2018_高等数学A_期末试题.pdf",
+      "source_pages": [
+        1,
+        5
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "无穷小",
+        "渐近线",
+        "导数",
+        "微分",
+        "极值",
+        "曲率",
+        "定积分",
+        "不定积分",
+        "反常积分",
+        "弧长",
+        "面积",
+        "微分方程",
+        "方程",
+        "收敛"
+      ],
+      "preview": "主管 哈尔滨工业大学(深圳) 2018 学年秋季学期 领导 审核 试 题 高等数学A 签字 题号 一 二 三 四 五 六 七 八 九 十 总分 得分 阅卷人 注意行为规范 遵守考场纪律 … 一、填空题（每小题2 分，共4 小题，满分8 分） … 2 x 3 … 1. 曲线 y  的渐近线方程是 . 2 … 1  x … 2. 曲线 y  2e ( x )1  x 在点 ,1( 2 ) 处的曲率 K  . …授课教师 … 1 ",
+      "characters": 4152,
+      "sha256": "bfeac95f6d7784097f5e24cd68a3cc7b59b396f8a3065bd3665f25a9255f7335",
+      "group": "Shenzhen/2018_Final",
+      "version": "provided_primary",
+      "year": 2018,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2018_Final/Answers/pages_001-004.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Questions/pages_001-005.md",
+      "title": "深圳 2017 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1880d63a8f6a2fbc64a7db807378aeb77952dd64577d17dfc37fcd71c2a1bf14",
+      "source_name": "微积分A期末真题合集/深圳/2017_高等数学A_期末试题.pdf",
+      "source_pages": [
+        1,
+        5
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "渐近线",
+        "微分",
+        "极值",
+        "曲率",
+        "定积分",
+        "不定积分",
+        "面积",
+        "体积",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "主管 哈尔滨工业大学(深圳) 2017 学年秋季学期 领导 审核 试 题 高等数学A 签字 题号 一 二 三 四 五 六 七 八 九 十 总分 得分 阅卷人 注意行为规范 遵守考场纪律 … 一、填空题（每小题2 分，共4 小题，满分8 分） … 1. 曲线 y  x 2  6 x  10 在点 ()1,3 处的曲率 K  . … … 2. 不定积分  sin xe 2 cos xd x   C . … …  99 (si",
+      "characters": 3854,
+      "sha256": "fdf4d8f4ae4dc57ba420e317a464a2bc6649410ab73ea22534d43bae542e5f5c",
+      "group": "Shenzhen/2017_Final",
+      "version": "provided_primary",
+      "year": 2017,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Answers/pages_001-004.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Answers/pages_005-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Questions/pages_006-006.md",
+      "title": "深圳 2017 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "1880d63a8f6a2fbc64a7db807378aeb77952dd64577d17dfc37fcd71c2a1bf14",
+      "source_name": "微积分A期末真题合集/深圳/2017_高等数学A_期末试题.pdf",
+      "source_pages": [
+        6,
+        6
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "02_diff1"
+      ],
+      "keywords": [
+        "导数"
+      ],
+      "preview": "八、(3 分) 设函数 f (x ) 在区间 [ ,0 ]1 上有二阶导数，且满足条件 f ( x )  a , f ( x )  b , 其中 a, b b 都是非负实数, c 是 ( ,0 )1 内任一点, 证明 f ( c )  2 a  . 2 第6页（共6页）",
+      "characters": 443,
+      "sha256": "5a13f223475a7b94a024973c61a563589ce6790223444d123a4368a919091efb",
+      "group": "Shenzhen/2017_Final",
+      "version": "provided_primary",
+      "year": 2017,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Answers/pages_001-004.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Answers/pages_005-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2023_Final/Questions/pages_001-004.md",
+      "title": "深圳 2023 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "10aa50fcc4a84ecaf1e8a14d1202193a61f86b3f54c1ecb8bf9505641af35867",
+      "source_name": "微积分A期末真题合集/深圳/2023_微积分A_期末_回忆版试卷.pdf",
+      "source_pages": [
+        1,
+        4
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "渐近线",
+        "极值",
+        "曲率",
+        "拐点",
+        "反常积分",
+        "弧长",
+        "方程"
+      ],
+      "preview": "2023 级微积分A 期末考试（回忆版） 1 月5 日10:30~12:30 回忆：群u，群u，群u 群u，群u，群u，⋯⋯ 排版：一块肥皂 本试卷考试时间120 分钟，共16 题，共50 分，共2 页． 注意事项： 1. 答题前，考生先将自己的学院、姓名、学号填写清楚. 2. 请按照题号在试卷各题目的答题区域内作答，超出答题区域书写的答案无效；在草稿纸上答题无效. 3. 作图可先使用铅笔画出，确定后必须用黑色字迹的签字笔描",
+      "characters": 2857,
+      "sha256": "42c601bb6c9f7a43c110e04e0430b60a0e3471ab7412a393344186aa65fb5ca9",
+      "group": "Shenzhen/2023_Final",
+      "version": "provided_primary",
+      "year": 2023,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2023_Final/Answers/pages_001-004.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2023_Final/Answers/pages_005-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Questions/pages_001-005.md",
+      "title": "深圳 2019 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "2fb4b3d072099c4067e809c9fd11ef7abab511d320d5d4a6d3da750e74bcf71d",
+      "source_name": "微积分A期末真题合集/深圳/2019_高等数学A_期末试题.pdf",
+      "source_pages": [
+        1,
+        5
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "渐近线",
+        "微分",
+        "极值",
+        "曲率",
+        "拐点",
+        "定积分",
+        "不定积分",
+        "反常积分",
+        "面积",
+        "体积",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "主管 哈尔滨工业大学（深圳）2019/2020 学年秋季学期 领导 审核 试题（期末）签字 高等数学A 题号 一 二 三 四 五 六 七 八 九 十 总分 得分 阅卷人 注意行为规范 遵守考场纪律 … 一、填空题（每小题2 分，共4 小题，满分8 分） … x 2  2 … 1. 曲线 y x  5 的斜渐近线方程是 . … … 2 2. 抛物线 y  x  x 在点 ,1( 0 ) 处的曲率半径 R  .  姓名 …… ",
+      "characters": 3572,
+      "sha256": "047a22112b1ceb1b945e9439c2c51027e9acc8ec6ed01dd23076e9ca88bf090a",
+      "group": "Shenzhen/2019_Final",
+      "version": "provided_primary",
+      "year": 2019,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Answers/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Answers/pages_006-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Questions/pages_006-006.md",
+      "title": "深圳 2019 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "2fb4b3d072099c4067e809c9fd11ef7abab511d320d5d4a6d3da750e74bcf71d",
+      "source_name": "微积分A期末真题合集/深圳/2019_高等数学A_期末试题.pdf",
+      "source_pages": [
+        6,
+        6
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "01_limit"
+      ],
+      "keywords": [
+        "连续"
+      ],
+      "preview": "a b七、(3 分) 设函数 f (x ) 在区间a, b  上有二阶连续导函数，且 f ( )  0 ， M  max f ( x ) 2 a  x  b 2 3 b b  a   a  b  M b  a  f ( x ) d x  f     ．（即M 是 f (x ) 在a, b  上的最大值），证明： a 4  2  24 第6页（共6 页）",
+      "characters": 520,
+      "sha256": "cfc2587819e009a1c21e1035a3fc9fbe402c02c98ecf11a45a32200fa0037e47",
+      "group": "Shenzhen/2019_Final",
+      "version": "provided_primary",
+      "year": 2019,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Answers/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Answers/pages_006-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2024_Final/Questions/pages_001-002.md",
+      "title": "深圳 2024 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "bdded3814f35b01d770fce5ab1854f8d9b2da0162231c3a2aec1f523c1221c7f",
+      "source_name": "微积分A期末真题合集/深圳/2024年秋季学期高数期末考试（回忆版）.pdf",
+      "source_pages": [
+        1,
+        2
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "连续",
+        "无穷小",
+        "渐近线",
+        "拐点",
+        "弧长",
+        "方程",
+        "收敛"
+      ],
+      "preview": "2024年秋季学期高数期末考试（回忆版） 回忆整理：24学术讨论群（syhanjin 老汉 离谱 潜伏 混子 浮萍 東牆 天赐 卡基米 黄鹂 Yasumi Speculator Schwarz Fun10165 Jaaack） 一、选择题 1. 下列函数在 处可导的是 A. B. C. D. 2. ， 为正值数列， ，下列说法正确的是 A. ，则 必发散B. ，则 必收敛 C. ，则 必发散D. ，则 必收敛 3. ，则 A. 为奇函数",
+      "characters": 1921,
+      "sha256": "37da58427d87e8d1df71f7118088c67a714739401d4b172a387a70f920fb1a71",
+      "group": "Shenzhen/2024_Final",
+      "version": "provided_primary",
+      "year": 2024,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2024_Final/Answers/pages_001-002.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Answers/pages_001-005.md",
+      "title": "深圳 2019 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ef6ed2faff7b62727926ce2c69ac4c8dad6e739105d35589874f4192d8aa9b18",
+      "source_name": "微积分A期末真题合集/深圳/2019_高等数学A_期末答案.pdf",
+      "source_pages": [
+        1,
+        5
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "微分",
+        "极值",
+        "拐点",
+        "定积分",
+        "不定积分",
+        "面积",
+        "体积",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "2019 秋季学期高等数学A（期末）试题答案 一、填空题（每小题2 分，共4 小题，满分8 分）  ln 2 1. y x  5 ; 2. 2 ；3. 1; 4.  . 4 2 二、选择题（每小题2 分，共4 小题，满分8 分） 1. A; 2. C; 3. D; 4. B. 三、(5 分) 设函数 f ( x )  x 3  6 x 2  9 x  1 ，（1）求函数 f (x ) 的单调区间和极值； （2）确定方程 ",
+      "characters": 6123,
+      "sha256": "b7cb2d94ddb882bae66476fa3db2c9d938dbce362ab8008cfe4fe7da8c0a33e9",
+      "group": "Shenzhen/2019_Final",
+      "version": "provided_primary",
+      "year": 2019,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Questions/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Questions/pages_006-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Answers/pages_006-006.md",
+      "title": "深圳 2019 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "ef6ed2faff7b62727926ce2c69ac4c8dad6e739105d35589874f4192d8aa9b18",
+      "source_name": "微积分A期末真题合集/深圳/2019_高等数学A_期末答案.pdf",
+      "source_pages": [
+        6,
+        6
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1"
+      ],
+      "keywords": [
+        "连续",
+        "泰勒"
+      ],
+      "preview": "a b七、(3 分) 设函数 f (x ) 在区间a, b  上有二阶连续导函数，且 f ( )  0 ， 2 M  max f ( x ) （即M 是 f (x ) 在a, b  上的最大值），证明： a  x  b 2 3 b b  a   a  b  M b  a  ．a f ( x ) d x  f     4  2  24 a  b证将 f (x ) 在 处展开成二",
+      "characters": 1992,
+      "sha256": "924d87e2bcb35004cfb672f5a85526aca9900025bbda902e2534aef75170af17",
+      "group": "Shenzhen/2019_Final",
+      "version": "provided_primary",
+      "year": 2019,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Questions/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2019_Final/Questions/pages_006-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Answers/pages_001-005.md",
+      "title": "深圳 2022 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "2e95a6e95a8dc146e21a7b9b42ed89ab31b5196a86b8e5475705e0ac225a5f99",
+      "source_name": "微积分A期末真题合集/深圳/2022_微积分A_期末答案 .pdf",
+      "source_pages": [
+        1,
+        5
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "渐近线",
+        "导数",
+        "极值",
+        "拐点",
+        "定积分",
+        "不定积分",
+        "反常积分",
+        "方程"
+      ],
+      "preview": "2022 秋微积分A 期末试题答案 一、填空题（每小题2 分，共4 小题，满分8 分） 8 1 1 2 x 2 11.  ； 2. cos 1  e ； 3. 8400； 4. 2 x  或 . 3 x x 二、选择题（每小题2 分，共4 小题，满分8 分） 1. C； 2. C； 3. D； 4. B. ( x  )1 3 三、(5 分) 求函数 y x(  )1 2 的单调区间与极值，并求对应曲线的凹 凸区间、拐点以",
+      "characters": 5512,
+      "sha256": "72c5f9a41172574f3255f7c972b53351224b0120c72a022c5ee7b4777d1b285c",
+      "group": "Shenzhen/2022_Final",
+      "version": "provided_primary",
+      "year": 2022,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Questions/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Questions/pages_006-010.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Answers/pages_006-008.md",
+      "title": "深圳 2022 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "2e95a6e95a8dc146e21a7b9b42ed89ab31b5196a86b8e5475705e0ac225a5f99",
+      "source_name": "微积分A期末真题合集/深圳/2022_微积分A_期末答案 .pdf",
+      "source_pages": [
+        6,
+        8
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "导数",
+        "中值定理",
+        "弧长",
+        "面积",
+        "体积"
+      ],
+      "preview": "六、应用题（共2 题，每题3 分，满分6 分） 1. 求心脏线 r a 1(  cos) （ a  0 常数）的弧长与所围图形的面积. 解弧长为  r  d l  2 0 r 2  2     2 2 a 0 1  cosd  2 2 a 0 2 cos d  8 a 2 面积为  1 2 S  2 0 r d 2   1 2 2 2 4  3 2  2 0 a 1( ",
+      "characters": 3063,
+      "sha256": "8546cdfc9510230a060c169ae9d66ac0291ece13c708d1cf076ce4c90979466b",
+      "group": "Shenzhen/2022_Final",
+      "version": "provided_primary",
+      "year": 2022,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Questions/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Questions/pages_006-010.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2018_Final/Answers/pages_001-004.md",
+      "title": "深圳 2018 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "aa73921b1bf732249020229a2249a95b777117fcd33bc77a1e42ba8605d2759b",
+      "source_name": "微积分A期末真题合集/深圳/2018_高等数学A_期末答案.pdf",
+      "source_pages": [
+        1,
+        4
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "泰勒",
+        "定积分",
+        "面积",
+        "方程"
+      ],
+      "preview": "2018 秋高等数学A 期末试题答案 一、填空题 10 4 2 2 1. y  2 x 或 2 x y  0 或 y x2  0 ; 2. 或 3 或 ; 3. ; 25 2 5 10 3 10 1  2  x  x 3 4. 2  x 或 2 . 1  x 2 2  2 x 二、选择题 1. C; 2. C; 3. B; 4. D. 三、解答下列各题 1. 解: 求导得 f ( x )  ( 2 x 2 ",
+      "characters": 5000,
+      "sha256": "c350eb93df608119d2070bf87d05fb6eb46e6df03530aeef78cb02f705177204",
+      "group": "Shenzhen/2018_Final",
+      "version": "provided_primary",
+      "year": 2018,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2018_Final/Questions/pages_001-005.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Answers/pages_001-004.md",
+      "title": "深圳 2017 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "d582459477a368e8d648e4b99290b8b9c0e0c85bdd64984efbdf63c3228e8772",
+      "source_name": "微积分A期末真题合集/深圳/2017_高等数学A_期末答案.pdf",
+      "source_pages": [
+        1,
+        4
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "间断",
+        "渐近线",
+        "微分",
+        "定积分",
+        "体积",
+        "方程"
+      ],
+      "preview": "2017-高等数学A 试题参考答案 (2022.5.22 V2 2023.1 V2.1) （深圳） 2017学年秋季学期 一、填空题(每题 2分， A试题8 ) 1 2 cos x 21. 2 2. − e 3. 4. e −1 2 4 提示： y  2 1. y  = 2 x − 6, y  = 2, K = 3 = = 2 . 1 2 2 (1 + y  ) 1 2 cos x 1 2 cos x 2. 原积分 = -",
+      "characters": 7680,
+      "sha256": "40a8deb706e3f598e222c324f333ca52b377cc2ce51157458029909c9e5ddb15",
+      "group": "Shenzhen/2017_Final",
+      "version": "provided_primary",
+      "year": 2017,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Questions/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Questions/pages_006-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Answers/pages_005-006.md",
+      "title": "深圳 2017 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "d582459477a368e8d648e4b99290b8b9c0e0c85bdd64984efbdf63c3228e8772",
+      "source_name": "微积分A期末真题合集/深圳/2017_高等数学A_期末答案.pdf",
+      "source_pages": [
+        5,
+        6
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "02_diff1"
+      ],
+      "keywords": [
+        "泰勒"
+      ],
+      "preview": "2017-高等数学A 试题参考答案 (2022.5.22 V2 2023.1 V2.1) 所以0  x  1时，f ( x )  0，f ( x )单调递减,f ( x )  f (0) = 0 ， 所以0  x  1时，f ( x )  0，f ( x ) 单调递减,f ( x )  f (0) = 0 ， 所以0  x  1时， (1 + x )[ln(1 + x )] 2 − x 2  0, 也即",
+      "characters": 3311,
+      "sha256": "a2042b66d21e374b7c0b0d3877653d1f7c81d2fb271a0e09ae58b588efc6468c",
+      "group": "Shenzhen/2017_Final",
+      "version": "provided_primary",
+      "year": 2017,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Questions/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2017_Final/Questions/pages_006-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2023_Final/Answers/pages_001-004.md",
+      "title": "深圳 2023 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "2f14e5720f085c68a605dfef415ce3056147c022996cbea99bfec0c0e461d3e5",
+      "source_name": "微积分A期末真题合集/深圳/2023_微积分A_期末_参考答案.pdf",
+      "source_pages": [
+        1,
+        4
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "渐近线",
+        "曲率",
+        "拐点",
+        "弧长",
+        "收敛"
+      ],
+      "preview": "2023 级微积分A 期末考试（回忆版） 参考答案 编写&排版：一块肥皂 答案速查： 21. 2 12. ln 3 2 3. sin 1 - cos 1 4. 3 5. D 6. B 7. A 8. C 9. F(x) 在x = 0 处取得极小值F(0) = 0； 2 曲线y = F(x) 的拐点对应的横坐标为± ； 2 x2F'(x)dx =- e-x4 + C  1 2 3 ln (x + 1) 5 1110.（1） dx = l",
+      "characters": 8659,
+      "sha256": "7211f56a24548f7f3d5f7df2441abdc8ef88bd03291d5c8e9faf46ecfafa8dbe",
+      "group": "Shenzhen/2023_Final",
+      "version": "provided_primary",
+      "year": 2023,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2023_Final/Questions/pages_001-004.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2023_Final/Answers/pages_005-006.md",
+      "title": "深圳 2023 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "2f14e5720f085c68a605dfef415ce3056147c022996cbea99bfec0c0e461d3e5",
+      "source_name": "微积分A期末真题合集/深圳/2023_微积分A_期末_参考答案.pdf",
+      "source_pages": [
+        5,
+        6
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "06_series"
+      ],
+      "keywords": [
+        "夹逼",
+        "微分",
+        "中值定理",
+        "泰勒",
+        "极值",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "dm13. 依题意得：- = km，其中k = 0.9 t ，即dm =- 9 t dt， dt m 10 3 32 两边积分有：mln =- t + C0， 5 3 3 - 35t 2+C0 - 35t 2 取以e 为底的指数：m = e = e C0e ， 3 - 35t 2 不妨令C = e C0，则m = Ce ． 3 - 35t 2 又由于m  t=0= M = C × e0= C，故C = M ，回代得到m = Me ． ",
+      "characters": 5244,
+      "sha256": "017b3835d9053bc8e69ff82bd3aec9507824c2cf14a4adbdac9f1902c982702f",
+      "group": "Shenzhen/2023_Final",
+      "version": "provided_primary",
+      "year": 2023,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2023_Final/Questions/pages_001-004.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2021_Final/Questions/pages_001-003.md",
+      "title": "深圳 2021 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "c96d52b92197a0cbf41d674c4c18bfa7e2e8572c3e51341e9f0035aa09f29e0b",
+      "source_name": "微积分A期末真题合集/深圳/2021_高等数学A_期末试题.pdf",
+      "source_pages": [
+        1,
+        3
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "间断",
+        "微分",
+        "泰勒",
+        "极值",
+        "曲率",
+        "拐点",
+        "定积分",
+        "不定积分",
+        "反常积分",
+        "弧长",
+        "面积",
+        "体积",
+        "微分方程",
+        "方程",
+        "收敛"
+      ],
+      "preview": "2021 秋-高等数学A 期末试题回忆版本 声明：本人绝对未在考试中实施任何作弊行为，也绝对未将试卷带出考场，以下试题仅是凭记 忆整理，可能不尽准确，仅供参考。请不要将该试题传到工大以外。 哈尔滨工业大学（深圳）2021/2022 学年秋季学期 高等数学A 期末试题（回忆版本） 【2022.5.22 10:30-12:30】（此卷满分50 分） 一、填空题（每题2 分，共8 分） 1. 函数 y = x 2 − x + 1 在(0,1)",
+      "characters": 2496,
+      "sha256": "414e45995c3a3ac1281ec3cad4fe19671aba8d2045e113dddf22b31740d2dadf",
+      "group": "Shenzhen/2021_Final",
+      "version": "provided_primary",
+      "year": 2021,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2021_Final/Answers/pages_001-005.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2020_Final/Questions/pages_001-005.md",
+      "title": "深圳 2020 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "198d65f09de0a45f1284f0c99b2c5613f7fa55503e6c610ac765a8213fc4a3d6",
+      "source_name": "微积分A期末真题合集/深圳/2020_高等数学A_期末试题.pdf",
+      "source_pages": [
+        1,
+        5
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "连续",
+        "渐近线",
+        "微分",
+        "泰勒",
+        "极值",
+        "曲率",
+        "拐点",
+        "定积分",
+        "不定积分",
+        "弧长",
+        "面积",
+        "体积",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "主管 哈尔滨工业大学（深圳）2020/2021 学年秋季学期 领导 审核 试题（期末）签字 高等数学A 题号 一 二 三 四 五 六 七 八 九 十 总分 得分 阅卷人 注意行为规范 遵守考场纪律 … 一、填空题（每小题2 分，共四小题，满分8 分） …   2 x ． 1. 0 e d x  … … d  x 2  2. 0 cos( x  t ) d t   ． … d x     ．   3. ",
+      "characters": 3558,
+      "sha256": "0801b00a1b98d563473b1ea41695b8408a81701cd49d059e091b1f541e0413e6",
+      "group": "Shenzhen/2020_Final",
+      "version": "provided_primary",
+      "year": 2020,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2020_Final/Answers/pages_001-005.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2020_Final/Questions/pages_006-006.md",
+      "title": "深圳 2020 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "198d65f09de0a45f1284f0c99b2c5613f7fa55503e6c610ac765a8213fc4a3d6",
+      "source_name": "微积分A期末真题合集/深圳/2020_高等数学A_期末试题.pdf",
+      "source_pages": [
+        6,
+        6
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "01_limit"
+      ],
+      "keywords": [
+        "极限"
+      ],
+      "preview": "111111111111111  2 sin n x cos 2 x d x ( n  ,2,1,0 ) ，八、（4 分）设 a n 0 n  1 单调减少，且 a n  a n  2 ( n  ,3,2 ) ；（1）证明：数列 a n  n  2 a n（2）求极限 lim ． n   a n 1 第6页（共6 页）",
+      "characters": 485,
+      "sha256": "fb64edc18f0d0f1875d7e80311e14f394e5fbc8fd696496327a80fd33cfd4df6",
+      "group": "Shenzhen/2020_Final",
+      "version": "provided_primary",
+      "year": 2020,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2020_Final/Answers/pages_001-005.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2020_Final/Answers/pages_001-005.md",
+      "title": "深圳 2020 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "cbb610a67873f5a00923b384767508380d9b3e9d893ab2d6c158866f1d92b55b",
+      "source_name": "微积分A期末真题合集/深圳/2020_高等数学A_期末答案.pdf",
+      "source_pages": [
+        1,
+        5
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "间断",
+        "夹逼",
+        "渐近线",
+        "微分",
+        "罗尔",
+        "拐点",
+        "微分方程",
+        "方程"
+      ],
+      "preview": "2020-高等数学A 试题参考答案 (2022.2 编写 2023.1 修订) （深圳） 2020/2021学年秋季学期 A试题 参考答案 (每题 2分， 8 ) 1 2 1. 2. cos x 3. 4. y = x + 1 2 4 选择题 (每题 2分， 8 ) 1.（C） 2.（B） 3.（D） 4.（A） (6 ) （ 1） 该函数在定义区间上可导。函数定义域为( −1, +−) ( , −1) 由 lim f ( x ",
+      "characters": 8425,
+      "sha256": "20c3a1674144df4baaf1a116e109918fc24f126c3600e3bbee72328ec5b8a4e9",
+      "group": "Shenzhen/2020_Final",
+      "version": "provided_primary",
+      "year": 2020,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2020_Final/Questions/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2020_Final/Questions/pages_006-006.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Questions/pages_001-005.md",
+      "title": "深圳 2022 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "0bab6b9c0df479a53a3ac3afdca6e5b5fc851feedd14b93cdeaa0f2251efac5c",
+      "source_name": "微积分A期末真题合集/深圳/2022_微积分A_期末试题.pdf",
+      "source_pages": [
+        1,
+        5
+      ],
+      "methods": [
+        "pdf_text_layer"
+      ],
+      "quality": "text_formula_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "无穷小",
+        "渐近线",
+        "导数",
+        "极值",
+        "曲率",
+        "拐点",
+        "定积分",
+        "不定积分",
+        "反常积分",
+        "方程"
+      ],
+      "preview": "哈尔滨工业大学（深圳）2022 年秋季学期 主管 领导 审核 微积分A（期末）试题 签字 题 号 一 二 三 四 五 六 七 八 九 十 总分 得 分 阅卷人 考生须知：本次考试为闭卷考试，考试时间为120 分钟，总分50 分。 … 一、本题得分 … … … 填空题（每小题2 分，共4 小题，满分8 分） … …  2 x t 2 3 是 ax 的等价无穷小（a 是常数），则 e  1d t 1. 当 x  0 时 0  …",
+      "characters": 2864,
+      "sha256": "0e7a77f293d1e032f84c62527a42a957a3b7b20cea2ad3d94428478a59d68e32",
+      "group": "Shenzhen/2022_Final",
+      "version": "provided_primary",
+      "year": 2022,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Answers/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Answers/pages_006-008.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Questions/pages_006-010.md",
+      "title": "深圳 2022 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Questions",
+      "source_id": "0bab6b9c0df479a53a3ac3afdca6e5b5fc851feedd14b93cdeaa0f2251efac5c",
+      "source_name": "微积分A期末真题合集/深圳/2022_微积分A_期末试题.pdf",
+      "source_pages": [
+        6,
+        10
+      ],
+      "methods": [
+        "pdf_text_layer",
+        "windows_ocr"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "导数",
+        "弧长",
+        "面积",
+        "体积"
+      ],
+      "preview": "六、本题得分 应用题（共2 题，每题3 分，满分6 分） 1. 求心脏线 r a 1(  cos) （ a  0 常数）的弧长与所围图形的面积. 2. 设 D1 是由抛物线 y  2x 2 和直线 x  a , x  ,2 y  0 所围成的图形， D2 是由抛物 线 y  2x 2 和直线 x  a , y  0 所围成的图形，其中 0 a  2 ，（1）求由 D1 绕x 轴 旋转一周所成旋转体体积 1V 和",
+      "characters": 1684,
+      "sha256": "d40963f895197be104ec9a7ada2f3b8cea9c16a352d661b99e05f598c7144a39",
+      "group": "Shenzhen/2022_Final",
+      "version": "provided_primary",
+      "year": 2022,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Answers/pages_001-005.md",
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2022_Final/Answers/pages_006-008.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Shenzhen/2021_Final/Answers/pages_001-005.md",
+      "title": "深圳 2021 年秋季微积分 A / 高等数学 A 期末",
+      "kind": "exam",
+      "role": "Answers",
+      "source_id": "914321de01abfd8c3670f63d9adac34b501851178e98a235c43a6fa9c07933ef",
+      "source_name": "微积分A期末真题合集/深圳/2021_高等数学A_期末答案.pdf",
+      "source_pages": [
+        1,
+        5
+      ],
+      "methods": [
+        "pdf_text_and_windows_ocr",
+        "pdf_text_layer"
+      ],
+      "quality": "ocr_unverified",
+      "modules": [
+        "01_limit",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "夹逼",
+        "方程"
+      ],
+      "preview": "2021 秋-高等数学A 期末试题参考答案 (2022.5 2023.1 修订) 声明：本人绝对未在考试中实施任何作弊行为，也绝对未将试卷带出考场，以下试题仅是凭记 忆整理，可能不尽准确，仅供参考。请不要将试题和答案传到工大以外。 以下参考答案为本人根据回忆版本整理，汇总了自己和其他人的解法，仅供参考。 哈尔滨工业大学（深圳）2021/2022 学年秋季学期 高等数学A 期末试题 参考答案 一、填空题（每题2 分，共8 分） 2 2 3",
+      "characters": 7038,
+      "sha256": "0e45a8f693446eed05428f04fc8e8154ff436f4ccfb30d7f3574ceb5c25062ae",
+      "group": "Shenzhen/2021_Final",
+      "version": "provided_primary",
+      "year": 2021,
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Shenzhen/2021_Final/Questions/pages_001-003.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2022_Final/Generated_Answers/solutions.md",
+      "title": "本部 2022 年秋季微积分系列期末 · 补写答案",
+      "kind": "generated_solution",
+      "role": "Generated_Answers",
+      "source_id": "4ab78a6ed504b5fd0f251c5bfad4b9c82c4b51866c8437767bcbb23b0909a100",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考22-23年.pdf",
+      "source_pages": [
+        3,
+        7
+      ],
+      "year": 2022,
+      "methods": [
+        "manual_visual_transcription",
+        "ai_written_solution"
+      ],
+      "quality": "ai_written_reference_not_official",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "连续",
+        "间断",
+        "导数",
+        "罗尔",
+        "曲率",
+        "拐点",
+        "定积分",
+        "反常积分",
+        "换元",
+        "分部积分",
+        "面积",
+        "体积",
+        "方程",
+        "收敛"
+      ],
+      "preview": "第 1–15 题及全部课程分支补写解答。",
+      "characters": 4079,
+      "sha256": "226bc3e501c8f67f636873baf815a5eaf0c52092ba0eab143177947713a81c7d",
+      "group": "Main_Campus/2022_Final",
+      "version": "ai_generated",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "course_variants": [
+        "Mathematical_Analysis",
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2022_Final/Questions/pages_003-007.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    },
+    {
+      "path": "Practice/Higher_Mathematics/Exams/Main_Campus/2023_Final/Generated_Answers/solutions.md",
+      "title": "本部 2023 年秋季微积分系列期末 · 补写答案",
+      "kind": "generated_solution",
+      "role": "Generated_Answers",
+      "source_id": "4ab78a6ed504b5fd0f251c5bfad4b9c82c4b51866c8437767bcbb23b0909a100",
+      "source_name": "微积分A期末真题合集/本部/微积分A本部期末考22-23年.pdf",
+      "source_pages": [
+        1,
+        2
+      ],
+      "year": 2023,
+      "methods": [
+        "manual_visual_transcription",
+        "ai_written_solution"
+      ],
+      "quality": "ai_written_reference_not_official",
+      "modules": [
+        "01_limit",
+        "02_diff1",
+        "03_int1",
+        "06_series"
+      ],
+      "keywords": [
+        "极限",
+        "渐近线",
+        "导数",
+        "微分",
+        "拐点",
+        "弧长",
+        "面积",
+        "体积",
+        "方程"
+      ],
+      "preview": "第 1–15 题及数学分析、微积分 A/B/C/D/F 全部课程分支补写解答。",
+      "characters": 3561,
+      "sha256": "bf2e4d76a1ce31eddd383c15be45ab9159bdd8a4cf31f2ba211452a6ce0ec89f",
+      "group": "Main_Campus/2023_Final",
+      "version": "ai_generated",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "course_variants": [
+        "Mathematical_Analysis",
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "paired_paths": [
+        "Practice/Higher_Mathematics/Exams/Main_Campus/2023_Final/Questions/pages_001-002.md"
+      ],
+      "pairing_level": "paper_or_chapter_not_individual_question"
+    }
+  ]
+}

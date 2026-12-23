@@ -1,0 +1,27 @@
+{
+  "subject": "Higher_Mathematics",
+  "import_date": "2026-12-23",
+  "format": "UTF-8 Markdown and JSON",
+  "no_original_binary_copies": true,
+  "originals_unchanged": true,
+  "source_entries": 1,
+  "source_pdf_pages": 442,
+  "archive_integrity": "Both supplied ZIP archives passed per-file CRC checks; UTF-8 filenames without the ZIP UTF-8 flag were recovered.",
+  "quality_note": "页面齐全不等同于公式逐式校对；OCR、图形和矩阵需要回查原件。补写答案单独存放。",
+  "sources": [
+    {
+      "id": "e3e4061fbc9c51d1011554d3c66808166f11b1b3b917f0372ffcabcea47feb52",
+      "name": "高等数学·上册 第七版 (同济大学数学系) (Z-Library).pdf",
+      "archive": null,
+      "bytes": 56592978,
+      "page_count": 442,
+      "output_paths": [
+        "Course/Higher_Mathematics/Tongji_Higher_Mathematics_7th_Edition_Volume_1_OCR.md"
+      ],
+      "handling": "reused_existing_full_volume_ocr_and_existing_chapter_index",
+      "coverage_status": "existing_full_volume_ocr_reused; no_new_page_mapping_asserted",
+      "output_sha256": "e38ee5951caf0b1b1280a7763d68666358eb085642e08710354143036c01ff9e"
+    }
+  ],
+  "coverage_scope": "For each source, coverage includes its listed output_paths in both Course and Practice."
+}
